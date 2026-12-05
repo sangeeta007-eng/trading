@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-04T22:57:32.109Z",
+  "lastRun": "2026-12-05T09:58:43.761Z",
   "lastError": null,
   "seen": [
     "2026-17183",
@@ -43,21 +43,6 @@
       ],
       "agencyCount": 1,
       "matchedTerm": "\"Presidential Determination\" Defense Production Act",
-      "mentionsTracked": [],
-      "isNew": false
-    },
-    {
-      "documentNumber": "2026-16078",
-      "title": "DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials",
-      "date": "2026-08-06",
-      "url": "https://www.federalregister.gov/documents/2026/08/06/2026-16078/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and",
-      "type": "Rule",
-      "agencies": [
-        "Commerce Department",
-        "Industry and Security Bureau"
-      ],
-      "agencyCount": 2,
-      "matchedTerm": "\"Defense Production Act\" Title III",
       "mentionsTracked": [],
       "isNew": false
     }

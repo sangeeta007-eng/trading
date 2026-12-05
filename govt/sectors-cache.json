@@ -4,79 +4,79 @@
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Semiconductors",
-      "fetchedAt": "2026-11-28T09:38:27.868Z"
+      "fetchedAt": "2026-12-05T09:58:48.426Z"
     },
     "GFS": {
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Semiconductors",
-      "fetchedAt": "2026-11-28T09:38:27.921Z"
+      "fetchedAt": "2026-12-05T09:58:48.514Z"
     },
     "LHX": {
       "type": "STOCK",
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
-      "fetchedAt": "2026-11-28T09:38:27.983Z"
+      "fetchedAt": "2026-12-05T09:58:48.602Z"
     },
     "MP": {
       "type": "STOCK",
       "sector": "Basic Materials",
       "industry": "Other Industrial Metals & Mining",
-      "fetchedAt": "2026-11-28T09:38:28.059Z"
+      "fetchedAt": "2026-12-05T09:58:48.689Z"
     },
     "LAC": {
       "type": "STOCK",
       "sector": "Basic Materials",
       "industry": "Other Industrial Metals & Mining",
-      "fetchedAt": "2026-11-28T09:38:28.111Z"
+      "fetchedAt": "2026-12-05T09:58:48.775Z"
     },
     "TMQ": {
       "type": "STOCK",
       "sector": "Basic Materials",
       "industry": "Other Industrial Metals & Mining",
-      "fetchedAt": "2026-11-28T09:38:28.180Z"
+      "fetchedAt": "2026-12-05T09:58:48.864Z"
     },
     "QBTS": {
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Computer Hardware",
-      "fetchedAt": "2026-11-28T09:38:28.230Z"
+      "fetchedAt": "2026-12-05T09:58:48.952Z"
     },
     "RGTI": {
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Computer Hardware",
-      "fetchedAt": "2026-11-28T09:38:28.278Z"
+      "fetchedAt": "2026-12-05T09:58:49.042Z"
     },
     "IBM": {
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Information Technology Services",
-      "fetchedAt": "2026-11-28T09:38:28.327Z"
+      "fetchedAt": "2026-12-05T09:58:49.130Z"
     },
     "USAR": {
       "type": "STOCK",
       "sector": "Basic Materials",
       "industry": "Other Industrial Metals & Mining",
-      "fetchedAt": "2026-11-28T09:38:28.431Z"
+      "fetchedAt": "2026-12-05T09:58:49.218Z"
     },
     "ALMU": {
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Semiconductors",
-      "fetchedAt": "2026-11-28T09:38:28.479Z"
+      "fetchedAt": "2026-12-05T09:58:49.307Z"
     },
     "NVDA": {
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Semiconductors",
-      "fetchedAt": "2026-11-28T09:38:28.537Z"
+      "fetchedAt": "2026-12-05T09:58:49.396Z"
     },
     "AMD": {
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Semiconductors",
-      "fetchedAt": "2026-11-28T09:38:28.597Z"
+      "fetchedAt": "2026-12-05T09:58:49.484Z"
     },
     "SOXX": {
       "type": "ETF",
@@ -91,55 +91,55 @@
         {
           "symbol": "AMD",
           "name": "Advanced Micro Devices Inc",
-          "pct": 9.235659
-        },
-        {
-          "symbol": "NVDA",
-          "name": "NVIDIA Corp",
-          "pct": 7.982419999999999
-        },
-        {
-          "symbol": "MU",
-          "name": "Micron Technology Inc",
-          "pct": 7.9474
+          "pct": 8.89152
         },
         {
           "symbol": "AVGO",
           "name": "Broadcom Inc",
-          "pct": 7.58282
+          "pct": 8.56753
+        },
+        {
+          "symbol": "MU",
+          "name": "Micron Technology Inc",
+          "pct": 7.0461705
+        },
+        {
+          "symbol": "NVDA",
+          "name": "NVIDIA Corp",
+          "pct": 6.760249999999999
         },
         {
           "symbol": "INTC",
           "name": "Intel Corp",
-          "pct": 6.3269705
+          "pct": 6.470910000000001
         },
         {
           "symbol": "TXN",
           "name": "Texas Instruments Inc",
-          "pct": 4.96497
-        },
-        {
-          "symbol": "ADI",
-          "name": "Analog Devices Inc",
-          "pct": 4.95974
+          "pct": 5.33313
         },
         {
           "symbol": "QCOM",
           "name": "Qualcomm Inc",
-          "pct": 4.16226
+          "pct": 4.89912
         },
         {
-          "symbol": "MRVL",
-          "name": "Marvell Technology Inc",
-          "pct": 3.9956
+          "symbol": "ADI",
+          "name": "Analog Devices Inc",
+          "pct": 4.7396403
         },
         {
-          "symbol": "KLAC",
-          "name": "KLA Corp",
-          "pct": 3.87556
+          "symbol": "NXPI",
+          "name": "NXP Semiconductors NV",
+          "pct": 4.2270900000000005
+        },
+        {
+          "symbol": "MPWR",
+          "name": "Monolithic Power Systems Inc",
+          "pct": 4.21912
         }
       ],
-      "fetchedAt": "2026-11-28T09:38:29.288Z"
+      "fetchedAt": "2026-12-05T09:58:50.607Z"
     },
     "SMH": {
       "type": "ETF",
@@ -154,55 +154,55 @@
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corp",
-          "pct": 20.19254
+          "pct": 17.672819
         },
         {
           "symbol": "TSM",
           "name": "Taiwan Semiconductor Manufacturing Co Ltd ADR",
-          "pct": 9.57566
-        },
-        {
-          "symbol": "TXN",
-          "name": "Texas Instruments Inc",
-          "pct": 5.6981303
+          "pct": 9.91496
         },
         {
           "symbol": "AVGO",
           "name": "Broadcom Inc",
-          "pct": 5.6143798
+          "pct": 6.408949999999999
+        },
+        {
+          "symbol": "TXN",
+          "name": "Texas Instruments Inc",
+          "pct": 6.3620399999999995
         },
         {
           "symbol": "AMD",
           "name": "Advanced Micro Devices Inc",
-          "pct": 5.34505
+          "pct": 5.349939699999999
+        },
+        {
+          "symbol": "QCOM",
+          "name": "Qualcomm Inc",
+          "pct": 5.02477
         },
         {
           "symbol": "ADI",
           "name": "Analog Devices Inc",
-          "pct": 4.955560299999999
-        },
-        {
-          "symbol": "MU",
-          "name": "Micron Technology Inc",
-          "pct": 4.7497
-        },
-        {
-          "symbol": "ASML",
-          "name": "ASML Holding NV ADR",
-          "pct": 4.4960096
+          "pct": 4.89893
         },
         {
           "symbol": "KLAC",
           "name": "KLA Corp",
-          "pct": 4.2775
+          "pct": 4.54725
         },
         {
-          "symbol": "SKHY",
-          "name": "SK hynix Inc ADR",
-          "pct": 4.1447703
+          "symbol": "ASML",
+          "name": "ASML Holding NV ADR",
+          "pct": 4.53045
+        },
+        {
+          "symbol": "MU",
+          "name": "Micron Technology Inc",
+          "pct": 4.1335
         }
       ],
-      "fetchedAt": "2026-11-28T09:38:29.240Z"
+      "fetchedAt": "2026-12-05T09:58:50.521Z"
     },
     "XLK": {
       "type": "ETF",
@@ -217,55 +217,55 @@
         {
           "symbol": "AAPL",
           "name": "Apple Inc",
-          "pct": 15.312270999999999
+          "pct": 17.38327
         },
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corp",
-          "pct": 15.076919
+          "pct": 12.42157
         },
         {
           "symbol": "MSFT",
           "name": "Microsoft Corp",
-          "pct": 11.798599999999999
+          "pct": 12.1726304
         },
         {
           "symbol": "AVGO",
           "name": "Broadcom Inc",
-          "pct": 4.722980000000001
+          "pct": 5.19135
         },
         {
           "symbol": "AMD",
           "name": "Advanced Micro Devices Inc",
-          "pct": 4.5416098
+          "pct": 4.2535402
         },
         {
           "symbol": "MU",
           "name": "Micron Technology Inc",
-          "pct": 4.03578
+          "pct": 3.48091
         },
         {
           "symbol": "PLTR",
           "name": "Palantir Technologies Inc Ordinary Shares - Class A",
-          "pct": 2.6110700000000002
+          "pct": 2.63936
         },
         {
           "symbol": "CSCO",
           "name": "Cisco Systems Inc",
-          "pct": 2.53917
+          "pct": 2.63498
+        },
+        {
+          "symbol": "PANW",
+          "name": "Palo Alto Networks Inc",
+          "pct": 2.2429299
         },
         {
           "symbol": "INTC",
           "name": "Intel Corp",
-          "pct": 2.01421
-        },
-        {
-          "symbol": "AMAT",
-          "name": "Applied Materials Inc",
-          "pct": 1.9091700999999999
+          "pct": 2.00405
         }
       ],
-      "fetchedAt": "2026-11-28T09:38:29.384Z"
+      "fetchedAt": "2026-12-05T09:58:50.781Z"
     },
     "XSD": {
       "type": "ETF",
@@ -273,67 +273,67 @@
         {
           "key": "technology",
           "name": "Technology",
-          "pct": 99.46000000000001
+          "pct": 99.07000000000001
         },
         {
           "key": "industrials",
           "name": "Industrials",
-          "pct": 0.54
+          "pct": 0.9299999999999999
         }
       ],
       "holdings": [
         {
           "symbol": "SYNA",
           "name": "Synaptics Inc",
-          "pct": 3.48009
+          "pct": 3.7922900000000004
         },
         {
           "symbol": "NXPI",
           "name": "NXP Semiconductors NV",
-          "pct": 3.22422
-        },
-        {
-          "symbol": "TXN",
-          "name": "Texas Instruments Inc",
-          "pct": 3.1899900000000003
+          "pct": 3.53271
         },
         {
           "symbol": "SWKS",
           "name": "Skyworks Solutions Inc",
-          "pct": 3.1736100000000005
+          "pct": 3.4039600000000005
         },
         {
-          "symbol": "ADI",
-          "name": "Analog Devices Inc",
-          "pct": 3.16853
+          "symbol": "MPWR",
+          "name": "Monolithic Power Systems Inc",
+          "pct": 3.34621
         },
         {
-          "symbol": "PI",
-          "name": "Impinj Inc",
-          "pct": 3.0256000000000003
+          "symbol": "TXN",
+          "name": "Texas Instruments Inc",
+          "pct": 3.32844
         },
         {
-          "symbol": "MCHP",
-          "name": "Microchip Technology Inc",
-          "pct": 2.9380300000000004
+          "symbol": "CRUS",
+          "name": "Cirrus Logic Inc",
+          "pct": 3.22403
         },
         {
           "symbol": "OLED",
           "name": "Universal Display Corp",
-          "pct": 2.91261
+          "pct": 3.1445798
         },
         {
           "symbol": "SLAB",
           "name": "Silicon Laboratories Inc",
-          "pct": 2.8065199
+          "pct": 3.09359
         },
         {
-          "symbol": "ON",
-          "name": "ON Semiconductor Corp",
-          "pct": 2.8004501
+          "symbol": "PI",
+          "name": "Impinj Inc",
+          "pct": 3.09198
+        },
+        {
+          "symbol": "LSCC",
+          "name": "Lattice Semiconductor Corp",
+          "pct": 3.03315
         }
       ],
-      "fetchedAt": "2026-11-28T09:38:29.433Z"
+      "fetchedAt": "2026-12-05T09:58:50.867Z"
     },
     "PSI": {
       "type": "ETF",
@@ -348,55 +348,55 @@
         {
           "symbol": "TXN",
           "name": "Texas Instruments Inc",
-          "pct": 6.61992
+          "pct": 7.0683300000000004
         },
         {
           "symbol": "ADI",
           "name": "Analog Devices Inc",
-          "pct": 6.386839599999999
+          "pct": 6.0662199999999995
         },
         {
           "symbol": "AMD",
           "name": "Advanced Micro Devices Inc",
-          "pct": 6.0271602
-        },
-        {
-          "symbol": "MU",
-          "name": "Micron Technology Inc",
-          "pct": 5.4251000000000005
+          "pct": 5.76584
         },
         {
           "symbol": "KLAC",
           "name": "KLA Corp",
-          "pct": 4.92885
+          "pct": 5.1459
+        },
+        {
+          "symbol": "MU",
+          "name": "Micron Technology Inc",
+          "pct": 4.77761
         },
         {
           "symbol": "AMAT",
           "name": "Applied Materials Inc",
-          "pct": 4.65106
-        },
-        {
-          "symbol": "LRCX",
-          "name": "Lam Research Corp",
-          "pct": 4.34797
+          "pct": 4.468
         },
         {
           "symbol": "INTC",
           "name": "Intel Corp",
-          "pct": 4.3015298
+          "pct": 4.37296
+        },
+        {
+          "symbol": "LRCX",
+          "name": "Lam Research Corp",
+          "pct": 4.06638
         },
         {
           "symbol": "ENTG",
           "name": "Entegris Inc",
-          "pct": 3.4701299999999997
+          "pct": 3.71448
         },
         {
-          "symbol": "MCHP",
-          "name": "Microchip Technology Inc",
-          "pct": 3.28424
+          "symbol": "LSCC",
+          "name": "Lattice Semiconductor Corp",
+          "pct": 3.47316
         }
       ],
-      "fetchedAt": "2026-11-28T09:38:29.047Z"
+      "fetchedAt": "2026-12-05T09:58:50.176Z"
     },
     "ITA": {
       "type": "ETF",
@@ -411,55 +411,55 @@
         {
           "symbol": "GE",
           "name": "GE Aerospace",
-          "pct": 20.02375
+          "pct": 21.608129
         },
         {
           "symbol": "RTX",
           "name": "RTX Corp",
-          "pct": 17.21944
+          "pct": 16.84075
         },
         {
           "symbol": "BA",
           "name": "Boeing Co",
-          "pct": 6.825039500000001
+          "pct": 6.68044
         },
         {
           "symbol": "LMT",
           "name": "Lockheed Martin Corp",
-          "pct": 5.68729
+          "pct": 5.32191
         },
         {
           "symbol": "NOC",
           "name": "Northrop Grumman Corp",
-          "pct": 5.0640896
-        },
-        {
-          "symbol": "GD",
-          "name": "General Dynamics Corp",
-          "pct": 4.94738
+          "pct": 4.9817599999999995
         },
         {
           "symbol": "TDG",
           "name": "TransDigm Group Inc",
-          "pct": 4.77077
+          "pct": 4.83885
+        },
+        {
+          "symbol": "GD",
+          "name": "General Dynamics Corp",
+          "pct": 4.733560199999999
         },
         {
           "symbol": "HWM",
           "name": "Howmet Aerospace Inc",
-          "pct": 4.0105
-        },
-        {
-          "symbol": "LHX",
-          "name": "L3Harris Technologies Inc",
-          "pct": 3.9697700000000005
+          "pct": 4.3740302
         },
         {
           "symbol": "HONA",
           "name": "Honeywell Aerospace Inc",
-          "pct": 3.7519299999999998
+          "pct": 3.9369
+        },
+        {
+          "symbol": "LHX",
+          "name": "L3Harris Technologies Inc",
+          "pct": 3.75439
         }
       ],
-      "fetchedAt": "2026-11-28T09:38:28.803Z"
+      "fetchedAt": "2026-12-05T09:58:49.743Z"
     },
     "XAR": {
       "type": "ETF",
@@ -474,55 +474,55 @@
         {
           "symbol": "LMT",
           "name": "Lockheed Martin Corp",
-          "pct": 3.71888
-        },
-        {
-          "symbol": "HII",
-          "name": "Huntington Ingalls Industries Inc",
-          "pct": 3.4549299999999996
-        },
-        {
-          "symbol": "LHX",
-          "name": "L3Harris Technologies Inc",
-          "pct": 3.39454
-        },
-        {
-          "symbol": "NOC",
-          "name": "Northrop Grumman Corp",
-          "pct": 3.3112299999999997
-        },
-        {
-          "symbol": "TXT",
-          "name": "Textron Inc",
-          "pct": 3.2846599999999997
-        },
-        {
-          "symbol": "GD",
-          "name": "General Dynamics Corp",
-          "pct": 3.23496
+          "pct": 3.62719
         },
         {
           "symbol": "HEI",
           "name": "Heico Corp",
-          "pct": 3.15058
+          "pct": 3.4129199999999997
         },
         {
-          "symbol": "KRMN",
-          "name": "Karman Holdings Inc",
-          "pct": 3.1413499999999996
-        },
-        {
-          "symbol": "TDG",
-          "name": "TransDigm Group Inc",
-          "pct": 3.11923
+          "symbol": "SARO",
+          "name": "StandardAero Inc",
+          "pct": 3.40632
         },
         {
           "symbol": "HONA",
           "name": "Honeywell Aerospace Inc",
-          "pct": 3.11397
+          "pct": 3.3856202
+        },
+        {
+          "symbol": "HII",
+          "name": "Huntington Ingalls Industries Inc",
+          "pct": 3.3763397
+        },
+        {
+          "symbol": "NOC",
+          "name": "Northrop Grumman Corp",
+          "pct": 3.37495
+        },
+        {
+          "symbol": "LHX",
+          "name": "L3Harris Technologies Inc",
+          "pct": 3.32646
+        },
+        {
+          "symbol": "TDG",
+          "name": "TransDigm Group Inc",
+          "pct": 3.2776102000000003
+        },
+        {
+          "symbol": "WWD",
+          "name": "Woodward Inc",
+          "pct": 3.2679300000000002
+        },
+        {
+          "symbol": "TXT",
+          "name": "Textron Inc",
+          "pct": 3.2414199999999997
         }
       ],
-      "fetchedAt": "2026-11-28T09:38:29.336Z"
+      "fetchedAt": "2026-12-05T09:58:50.694Z"
     },
     "PPA": {
       "type": "ETF",
@@ -530,12 +530,12 @@
         {
           "key": "industrials",
           "name": "Industrials",
-          "pct": 90.580004
+          "pct": 91.040003
         },
         {
           "key": "technology",
           "name": "Technology",
-          "pct": 9.2700005
+          "pct": 8.81
         },
         {
           "key": "communication_services",
@@ -545,57 +545,57 @@
       ],
       "holdings": [
         {
-          "symbol": "LMT",
-          "name": "Lockheed Martin Corp",
-          "pct": 9.7586095
-        },
-        {
           "symbol": "RTX",
           "name": "RTX Corp",
-          "pct": 9.4648704
+          "pct": 9.4358504
         },
         {
           "symbol": "GE",
           "name": "GE Aerospace",
-          "pct": 8.55377
+          "pct": 9.40922
+        },
+        {
+          "symbol": "LMT",
+          "name": "Lockheed Martin Corp",
+          "pct": 9.36356
         },
         {
           "symbol": "BA",
           "name": "Boeing Co",
-          "pct": 7.850029999999999
+          "pct": 7.8323100000000005
         },
         {
           "symbol": "GD",
           "name": "General Dynamics Corp",
-          "pct": 5.6917902
+          "pct": 5.55114
         },
         {
           "symbol": "NOC",
           "name": "Northrop Grumman Corp",
-          "pct": 5.298719999999999
+          "pct": 5.31293
         },
         {
           "symbol": "LHX",
           "name": "L3Harris Technologies Inc",
-          "pct": 4.3104700000000005
+          "pct": 4.15561
         },
         {
           "symbol": "HONA",
           "name": "Honeywell Aerospace Inc",
-          "pct": 3.7044898
+          "pct": 3.9622699999999997
         },
         {
           "symbol": "HWM",
           "name": "Howmet Aerospace Inc",
-          "pct": 3.55465
+          "pct": 3.95176
         },
         {
           "symbol": "TDG",
           "name": "TransDigm Group Inc",
-          "pct": 3.4832302000000004
+          "pct": 3.6012500000000003
         }
       ],
-      "fetchedAt": "2026-11-28T09:38:28.998Z"
+      "fetchedAt": "2026-12-05T09:58:50.087Z"
     },
     "REMX": {
       "type": "ETF",
@@ -608,57 +608,57 @@
       ],
       "holdings": [
         {
-          "symbol": "SQM",
-          "name": "Sociedad Quimica Y Minera De Chile SA ADR",
-          "pct": 8.68694
-        },
-        {
           "symbol": "ALB",
           "name": "Albemarle Corp",
-          "pct": 8.66914
+          "pct": 8.64639
         },
         {
-          "symbol": "600111.SS",
-          "name": "China Northern Rare Earth (Group) High-Tech Co Ltd Class A",
-          "pct": 7.24353
-        },
-        {
-          "symbol": "MP",
-          "name": "MP Materials Corp Ordinary Shares - Class A",
-          "pct": 7.102079999999999
+          "symbol": "SQM",
+          "name": "Sociedad Quimica Y Minera De Chile SA ADR",
+          "pct": 8.4722206
         },
         {
           "symbol": "LYC.AX",
           "name": "Lynas Rare Earths Ltd",
-          "pct": 6.804830000000001
+          "pct": 8.08459
+        },
+        {
+          "symbol": "600111.SS",
+          "name": "China Northern Rare Earth (Group) High-Tech Co Ltd Class A",
+          "pct": 7.57374
+        },
+        {
+          "symbol": "MP",
+          "name": "MP Materials Corp Ordinary Shares - Class A",
+          "pct": 7.03416
         },
         {
           "symbol": "PLS.AX",
           "name": "PLS Group Ltd",
-          "pct": 5.369470300000001
+          "pct": 5.5858497
         },
         {
           "symbol": "601958.SS",
           "name": "Jinduicheng Molybdenum Co Ltd Class A",
-          "pct": 4.95019
-        },
-        {
-          "symbol": "ILU.AX",
-          "name": "Iluka Resources Ltd",
-          "pct": 4.47024
+          "pct": 5.427460399999999
         },
         {
           "symbol": "600549.SS",
           "name": "Xiamen Tungsten Co Ltd Class A",
-          "pct": 4.397950300000001
+          "pct": 4.8793299999999995
         },
         {
-          "symbol": "7610.TW",
-          "name": "Lianyou Metals Co Ltd",
-          "pct": 3.87182
+          "symbol": "ILU.AX",
+          "name": "Iluka Resources Ltd",
+          "pct": 4.6005502
+        },
+        {
+          "symbol": "600392.SS",
+          "name": "Shenghe Resources Holding Co Ltd Class A",
+          "pct": 3.4913100000000004
         }
       ],
-      "fetchedAt": "2026-11-28T09:38:29.144Z"
+      "fetchedAt": "2026-12-05T09:58:50.348Z"
     },
     "PICK": {
       "type": "ETF",
@@ -666,17 +666,17 @@
         {
           "key": "basic_materials",
           "name": "Materials",
-          "pct": 97.019994
+          "pct": 97.199994
         },
         {
           "key": "industrials",
           "name": "Industrials",
-          "pct": 2.1
+          "pct": 2.08
         },
         {
           "key": "technology",
           "name": "Technology",
-          "pct": 0.7900001
+          "pct": 0.62
         },
         {
           "key": "financial_services",
@@ -688,55 +688,55 @@
         {
           "symbol": "BHP.AX",
           "name": "BHP Group Ltd",
-          "pct": 14.24838
-        },
-        {
-          "symbol": "FCX",
-          "name": "Freeport-McMoRan Inc",
-          "pct": 6.2186398
+          "pct": 14.221710000000002
         },
         {
           "symbol": "RIO.L",
           "name": "Rio Tinto PLC Ordinary Shares",
-          "pct": 6.03075
+          "pct": 6.2234603
         },
         {
-          "symbol": "GLEN.L",
-          "name": "Glencore PLC",
-          "pct": 4.52541
+          "symbol": "FCX",
+          "name": "Freeport-McMoRan Inc",
+          "pct": 5.5307597
         },
         {
           "symbol": "NUE",
           "name": "Nucor Corp",
-          "pct": 4.21108
+          "pct": 4.3491903999999995
+        },
+        {
+          "symbol": "GLEN.L",
+          "name": "Glencore PLC",
+          "pct": 4.344190299999999
         },
         {
           "symbol": "AAL.L",
           "name": "Anglo American PLC",
-          "pct": 3.64306
+          "pct": 3.5467199999999997
         },
         {
           "symbol": "VALE3.SA",
           "name": "Vale SA",
-          "pct": 2.8982602
+          "pct": 2.8879099
         },
         {
           "symbol": "RIO.AX",
           "name": "Rio Tinto Ltd",
-          "pct": 2.6682799999999998
-        },
-        {
-          "symbol": "GMEXICOB.MX",
-          "name": "Grupo Mexico SAB de CV Class B",
-          "pct": 2.42427
+          "pct": 2.7206799999999998
         },
         {
           "symbol": "STLD",
           "name": "Steel Dynamics Inc",
-          "pct": 2.37938
+          "pct": 2.2695798
+        },
+        {
+          "symbol": "GMEXICOB.MX",
+          "name": "Grupo Mexico SAB de CV Class B",
+          "pct": 2.1327801
         }
       ],
-      "fetchedAt": "2026-11-28T09:38:28.951Z"
+      "fetchedAt": "2026-12-05T09:58:50.003Z"
     },
     "LIT": {
       "type": "ETF",
@@ -744,77 +744,77 @@
         {
           "key": "basic_materials",
           "name": "Materials",
-          "pct": 46.37
+          "pct": 53.5
         },
         {
           "key": "industrials",
           "name": "Industrials",
-          "pct": 26.419999999999998
+          "pct": 25.61
         },
         {
           "key": "technology",
           "name": "Technology",
-          "pct": 17.989999
+          "pct": 11.790000000000001
         },
         {
           "key": "consumer_cyclical",
           "name": "Consumer Cyclical",
-          "pct": 9.22
+          "pct": 9.1000006
         }
       ],
       "holdings": [
         {
           "symbol": "RIO",
           "name": "Rio Tinto PLC ADR",
-          "pct": 22.91435
-        },
-        {
-          "symbol": "006400.KQ",
-          "name": "Samsung SDI Co Ltd",
-          "pct": 6.99977
-        },
-        {
-          "symbol": "6752.T",
-          "name": "Panasonic Holdings Corp",
-          "pct": 6.68305
-        },
-        {
-          "symbol": "002371.SZ",
-          "name": "NAURA Technology Group Co Ltd Class A",
-          "pct": 5.74698
+          "pct": 19.64281
         },
         {
           "symbol": "TSLA",
           "name": "Tesla Inc",
-          "pct": 5.7333796999999995
-        },
-        {
-          "symbol": "6762.T",
-          "name": "TDK Corp",
-          "pct": 5.714409799999999
-        },
-        {
-          "symbol": "373220.KQ",
-          "name": "LG Energy Solution Ltd",
-          "pct": 4.93166
+          "pct": 5.3547703
         },
         {
           "symbol": "ALB",
           "name": "Albemarle Corp",
-          "pct": 4.1514903
+          "pct": 5.1382598
+        },
+        {
+          "symbol": "002371.SZ",
+          "name": "NAURA Technology Group Co Ltd Class A",
+          "pct": 4.50363
         },
         {
           "symbol": "300014.SZ",
           "name": "EVE Energy Co Ltd Class A",
-          "pct": 3.65372
+          "pct": 4.4537302
+        },
+        {
+          "symbol": "006400.KQ",
+          "name": "Samsung SDI Co Ltd",
+          "pct": 4.10013
+        },
+        {
+          "symbol": "603799.SS",
+          "name": "Zhejiang Huayou Cobalt Co Ltd Class A",
+          "pct": 3.93323
+        },
+        {
+          "symbol": "6762.T",
+          "name": "TDK Corp",
+          "pct": 3.80041
         },
         {
           "symbol": "01211",
           "name": "BYD Co Ltd Class H",
-          "pct": 3.3515200000000003
+          "pct": 3.71697
+        },
+        {
+          "symbol": "373220.KQ",
+          "name": "LG Energy Solution Ltd",
+          "pct": 3.67822
         }
       ],
-      "fetchedAt": "2026-11-28T09:38:28.903Z"
+      "fetchedAt": "2026-12-05T09:58:49.916Z"
     },
     "BATT": {
       "type": "ETF",
@@ -822,77 +822,77 @@
         {
           "key": "basic_materials",
           "name": "Materials",
-          "pct": 54.55
-        },
-        {
-          "key": "consumer_cyclical",
-          "name": "Consumer Cyclical",
-          "pct": 21.38
+          "pct": 52.449999999999996
         },
         {
           "key": "industrials",
           "name": "Industrials",
-          "pct": 21.270001
+          "pct": 24.08
+        },
+        {
+          "key": "consumer_cyclical",
+          "name": "Consumer Cyclical",
+          "pct": 20.68
         },
         {
           "key": "technology",
           "name": "Technology",
-          "pct": 2.7999999
+          "pct": 2.79
         }
       ],
       "holdings": [
         {
           "symbol": "TSLA",
           "name": "Tesla Inc",
-          "pct": 9.839839999999999
+          "pct": 8.064309999999999
         },
         {
           "symbol": "BHP.AX",
           "name": "BHP Group Ltd",
-          "pct": 7.477340000000001
-        },
-        {
-          "symbol": "FCX",
-          "name": "Freeport-McMoRan Inc",
-          "pct": 6.3759595000000004
+          "pct": 6.908739999999999
         },
         {
           "symbol": "300750.SZ",
           "name": "Contemporary Amperex Technology Co Ltd Class A",
-          "pct": 4.8959
+          "pct": 6.0197502
+        },
+        {
+          "symbol": "FCX",
+          "name": "Freeport-McMoRan Inc",
+          "pct": 4.96526
         },
         {
           "symbol": "01211",
           "name": "BYD Co Ltd Class H",
-          "pct": 4.6272602
-        },
-        {
-          "symbol": "BE",
-          "name": "Bloom Energy Corp Class A",
-          "pct": 4.37267
+          "pct": 4.60414
         },
         {
           "symbol": "GMEXICOB.MX",
           "name": "Grupo Mexico SAB de CV Class B",
-          "pct": 3.3107100000000003
+          "pct": 4.5721203
         },
         {
-          "symbol": "006400.KQ",
-          "name": "Samsung SDI Co Ltd",
-          "pct": 3.0067898
+          "symbol": "BE",
+          "name": "Bloom Energy Corp Class A",
+          "pct": 4.087219999999999
         },
         {
           "symbol": "6762.T",
           "name": "TDK Corp",
-          "pct": 2.7938599
+          "pct": 2.77475
         },
         {
           "symbol": "TECK-B.TO",
           "name": "Teck Resources Ltd Class B (Sub Voting)",
-          "pct": 2.76297
+          "pct": 2.4142799999999998
+        },
+        {
+          "symbol": "006400.KQ",
+          "name": "Samsung SDI Co Ltd",
+          "pct": 2.1909
         }
       ],
-      "fetchedAt": "2026-11-28T09:38:28.755Z"
+      "fetchedAt": "2026-12-05T09:58:49.657Z"
     },
     "SIL": {
       "type": "ETF",
@@ -900,62 +900,62 @@
         {
           "key": "basic_materials",
           "name": "Materials",
-          "pct": 99.85000000000001
+          "pct": 99.83
         },
         {
           "key": "consumer_defensive",
           "name": "Consumer Staples",
-          "pct": 0.15
+          "pct": 0.16999999999999998
         }
       ],
       "holdings": [
         {
           "symbol": "WPM.TO",
           "name": "Wheaton Precious Metals Corp",
-          "pct": 24.784032
+          "pct": 25.5375
         },
         {
           "symbol": "PAAS.TO",
           "name": "Pan American Silver Corp",
-          "pct": 11.4466
+          "pct": 10.66212
         },
         {
           "symbol": "CDE",
           "name": "Coeur Mining Inc",
-          "pct": 9.63634
-        },
-        {
-          "symbol": "PE&OLES.MX",
-          "name": "Industrias Penoles SAB de CV",
-          "pct": 4.75918
+          "pct": 9.649090000000001
         },
         {
           "symbol": "OR.TO",
           "name": "OR Royalties Inc",
-          "pct": 4.6111699999999995
+          "pct": 5.12394
         },
         {
           "symbol": "HL",
           "name": "Hecla Mining Co",
-          "pct": 4.5985397
-        },
-        {
-          "symbol": "SSRM.TO",
-          "name": "SSR Mining Inc",
-          "pct": 4.12389
+          "pct": 4.49388
         },
         {
           "symbol": "FRES.L",
           "name": "Fresnillo PLC",
-          "pct": 4.003950199999999
+          "pct": 4.3297799999999995
         },
         {
-          "symbol": "BVN",
-          "name": "Compania De Minas Buenaventura SAA ADR",
-          "pct": 3.7778600000000004
+          "symbol": "PE&OLES.MX",
+          "name": "Industrias Penoles SAB de CV",
+          "pct": 4.30828
+        },
+        {
+          "symbol": "SSRM.TO",
+          "name": "SSR Mining Inc",
+          "pct": 3.88643
+        },
+        {
+          "symbol": "DSV.TO",
+          "name": "Discovery Mining Ltd",
+          "pct": 3.18361
         }
       ],
-      "fetchedAt": "2026-11-28T09:38:29.193Z"
+      "fetchedAt": "2026-12-05T09:58:50.435Z"
     },
     "QTUM": {
       "type": "ETF",
@@ -963,12 +963,12 @@
         {
           "key": "technology",
           "name": "Technology",
-          "pct": 78.419995
+          "pct": 77.26999500000001
         },
         {
           "key": "industrials",
           "name": "Industrials",
-          "pct": 10.75
+          "pct": 11.61
         },
         {
           "key": "communication_services",
@@ -978,67 +978,67 @@
         {
           "key": "consumer_cyclical",
           "name": "Consumer Cyclical",
-          "pct": 2.4600001
+          "pct": 2.6400002
         },
         {
           "key": "healthcare",
           "name": "Healthcare",
-          "pct": 1.67
+          "pct": 1.79
         }
       ],
       "holdings": [
         {
-          "symbol": "3443.TW",
-          "name": "Global Unichip Corp",
-          "pct": 2.41818
+          "symbol": "NET",
+          "name": "Cloudflare Inc",
+          "pct": 2.1307
         },
         {
           "symbol": "ESTC",
           "name": "Elastic NV",
-          "pct": 2.0903598999999997
+          "pct": 1.97237
+        },
+        {
+          "symbol": "3443.TW",
+          "name": "Global Unichip Corp",
+          "pct": 1.89398
         },
         {
           "symbol": "PLTR",
           "name": "Palantir Technologies Inc Ordinary Shares - Class A",
-          "pct": 1.8466799999999999
-        },
-        {
-          "symbol": "HQ",
-          "name": "Horizon Quantum Holdings Ltd Class A",
-          "pct": 1.8318500000000002
-        },
-        {
-          "symbol": "NTNX",
-          "name": "Nutanix Inc Class A",
-          "pct": 1.7676001000000001
-        },
-        {
-          "symbol": "MSFT",
-          "name": "Microsoft Corp",
-          "pct": 1.7154200000000002
-        },
-        {
-          "symbol": "NET",
-          "name": "Cloudflare Inc",
-          "pct": 1.66891
-        },
-        {
-          "symbol": "SNOW",
-          "name": "Snowflake Inc Ordinary Shares",
-          "pct": 1.6663299999999999
-        },
-        {
-          "symbol": "REY.MI",
-          "name": "Reply SpA",
-          "pct": 1.66565
+          "pct": 1.8245500000000001
         },
         {
           "symbol": "RDNT",
           "name": "RadNet Inc",
-          "pct": 1.6503
+          "pct": 1.7681900000000002
+        },
+        {
+          "symbol": "ARQQ",
+          "name": "Arqit Quantum Inc",
+          "pct": 1.76116
+        },
+        {
+          "symbol": "MSFT",
+          "name": "Microsoft Corp",
+          "pct": 1.72981
+        },
+        {
+          "symbol": "REY.MI",
+          "name": "Reply SpA",
+          "pct": 1.71404
+        },
+        {
+          "symbol": "SNOW",
+          "name": "Snowflake Inc Ordinary Shares",
+          "pct": 1.71262
+        },
+        {
+          "symbol": "6701.T",
+          "name": "NEC Corp",
+          "pct": 1.6929701
         }
       ],
-      "fetchedAt": "2026-11-28T09:38:29.096Z"
+      "fetchedAt": "2026-12-05T09:58:50.262Z"
     },
     "KOMP": {
       "type": "ETF",
@@ -1046,32 +1046,27 @@
         {
           "key": "technology",
           "name": "Technology",
-          "pct": 39.060003
+          "pct": 37.8
         },
         {
           "key": "industrials",
           "name": "Industrials",
-          "pct": 23.1
+          "pct": 24.239999
         },
         {
           "key": "healthcare",
           "name": "Healthcare",
-          "pct": 15.9
+          "pct": 16.34
         },
         {
           "key": "consumer_cyclical",
           "name": "Consumer Cyclical",
-          "pct": 5.5
+          "pct": 5.72
         },
         {
           "key": "communication_services",
           "name": "Communications",
-          "pct": 4.5
-        },
-        {
-          "key": "financial_services",
-          "name": "Financials",
-          "pct": 3.45
+          "pct": 4.38
         },
         {
           "key": "utilities",
@@ -1079,74 +1074,79 @@
           "pct": 3.18
         },
         {
+          "key": "financial_services",
+          "name": "Financials",
+          "pct": 3.1300000000000003
+        },
+        {
           "key": "basic_materials",
           "name": "Materials",
-          "pct": 3.0299999
+          "pct": 3.1
         },
         {
           "key": "energy",
           "name": "Energy",
-          "pct": 1.68
+          "pct": 1.5800001000000001
         },
         {
           "key": "consumer_defensive",
           "name": "Consumer Staples",
-          "pct": 0.58999998
+          "pct": 0.50999997
         }
       ],
       "holdings": [
         {
-          "symbol": "TWST",
-          "name": "Twist Bioscience Corp",
-          "pct": 1.72771
-        },
-        {
           "symbol": "PTC",
           "name": "PTC Inc",
-          "pct": 1.45056
+          "pct": 1.56176
         },
         {
-          "symbol": "DDD",
-          "name": "3D Systems Corp",
-          "pct": 1.15754
-        },
-        {
-          "symbol": "ESLT.TA",
-          "name": "Elbit Systems Ltd",
-          "pct": 1.0961
-        },
-        {
-          "symbol": "BRKR",
-          "name": "Bruker Corp",
-          "pct": 1.0641299
+          "symbol": "TWST",
+          "name": "Twist Bioscience Corp",
+          "pct": 1.4127
         },
         {
           "symbol": "U",
           "name": "Unity Software Inc Ordinary Shares",
-          "pct": 0.9681000000000001
+          "pct": 1.41128
         },
         {
-          "symbol": "AMBA",
-          "name": "Ambarella Inc",
-          "pct": 0.88541005
+          "symbol": "BRKR",
+          "name": "Bruker Corp",
+          "pct": 1.20964
         },
         {
-          "symbol": "HIMX",
-          "name": "Himax Technologies Inc ADR",
-          "pct": 0.8674200999999999
+          "symbol": "ESLT.TA",
+          "name": "Elbit Systems Ltd",
+          "pct": 1.0554700000000001
         },
         {
           "symbol": "TSLA",
           "name": "Tesla Inc",
-          "pct": 0.8357801
+          "pct": 0.92495
         },
         {
-          "symbol": "NVDA",
-          "name": "NVIDIA Corp",
-          "pct": 0.7914300000000001
+          "symbol": "META",
+          "name": "Meta Platforms Inc Class A",
+          "pct": 0.804
+        },
+        {
+          "symbol": "OUST",
+          "name": "Ouster Inc Ordinary Shares - Class A",
+          "pct": 0.78017004
+        },
+        {
+          "symbol": "PSN",
+          "name": "Parsons Corp",
+          "pct": 0.7410100000000001
+        },
+        {
+          "symbol": "TDY",
+          "name": "Teledyne Technologies Inc",
+          "pct": 0.72329002
         }
       ],
-      "fetchedAt": "2026-11-28T09:38:28.856Z"
+      "fetchedAt": "2026-12-05T09:58:49.831Z"
     },
     "ARKQ": {
       "type": "ETF",
@@ -1154,92 +1154,92 @@
         {
           "key": "industrials",
           "name": "Industrials",
-          "pct": 42.279997
+          "pct": 43.419999999999995
         },
         {
           "key": "technology",
           "name": "Technology",
-          "pct": 28.24
+          "pct": 26.049998000000002
         },
         {
           "key": "consumer_cyclical",
           "name": "Consumer Cyclical",
-          "pct": 20.330000000000002
+          "pct": 21.370001
         },
         {
           "key": "communication_services",
           "name": "Communications",
-          "pct": 5.0200000000000005
+          "pct": 4.99
         },
         {
           "key": "healthcare",
           "name": "Healthcare",
-          "pct": 1.7999999999999998
+          "pct": 1.9199998999999999
         },
         {
           "key": "energy",
           "name": "Energy",
-          "pct": 1.4099999
+          "pct": 1.39
         },
         {
           "key": "utilities",
           "name": "Utilities",
-          "pct": 0.9299999999999999
+          "pct": 0.8500000000000001
         }
       ],
       "holdings": [
         {
           "symbol": "TSLA",
           "name": "Tesla Inc",
-          "pct": 12.96677
+          "pct": 14.43798
         },
         {
           "symbol": "SPCX",
           "name": "Space Exploration Technologies Corp Class A",
-          "pct": 8.2307905
-        },
-        {
-          "symbol": "NVDA",
-          "name": "NVIDIA Corp",
-          "pct": 5.78091
+          "pct": 10.25426
         },
         {
           "symbol": "KTOS",
           "name": "Kratos Defense & Security Solutions Inc",
-          "pct": 5.60863
+          "pct": 4.782780300000001
         },
         {
-          "symbol": "PLTR",
-          "name": "Palantir Technologies Inc Ordinary Shares - Class A",
-          "pct": 5.04646
-        },
-        {
-          "symbol": "GOOG",
-          "name": "Alphabet Inc Class C",
-          "pct": 4.1584200000000004
+          "symbol": "NVDA",
+          "name": "NVIDIA Corp",
+          "pct": 4.650180000000001
         },
         {
           "symbol": "RKLB",
           "name": "Rocket Lab Corp",
-          "pct": 3.8597399999999995
+          "pct": 4.4285499999999995
         },
         {
-          "symbol": "TER",
-          "name": "Teradyne Inc",
-          "pct": 3.68119
+          "symbol": "GOOG",
+          "name": "Alphabet Inc Class C",
+          "pct": 4.2027898
         },
         {
           "symbol": "AMZN",
           "name": "Amazon.com Inc",
-          "pct": 3.6021400000000003
+          "pct": 3.9210997999999995
         },
         {
-          "symbol": "AVAV",
-          "name": "AeroVironment Inc",
-          "pct": 3.4637797999999997
+          "symbol": "PLTR",
+          "name": "Palantir Technologies Inc Ordinary Shares - Class A",
+          "pct": 3.7985798
+        },
+        {
+          "symbol": "LHX",
+          "name": "L3Harris Technologies Inc",
+          "pct": 3.5794
+        },
+        {
+          "symbol": "TER",
+          "name": "Teradyne Inc",
+          "pct": 3.4156899999999997
         }
       ],
-      "fetchedAt": "2026-11-28T09:38:28.703Z"
+      "fetchedAt": "2026-12-05T09:58:49.569Z"
     },
     "MU": {
       "type": "STOCK",
@@ -2443,5 +2443,5 @@
       "fetchedAt": "2026-12-02T11:59:23.694Z"
     }
   },
-  "lastRun": "2026-12-02T11:59:23.694Z"
+  "lastRun": "2026-12-05T09:58:50.867Z"
 }
