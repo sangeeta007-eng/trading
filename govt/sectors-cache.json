@@ -1245,73 +1245,73 @@
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Semiconductors",
-      "fetchedAt": "2026-12-02T11:59:22.731Z"
+      "fetchedAt": "2026-12-10T04:38:32.796Z"
     },
     "AVGO": {
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Semiconductors",
-      "fetchedAt": "2026-12-02T11:59:22.766Z"
+      "fetchedAt": "2026-12-10T04:38:32.859Z"
     },
     "TSLA": {
       "type": "STOCK",
       "sector": "Consumer Cyclical",
       "industry": "Auto Manufacturers",
-      "fetchedAt": "2026-12-02T11:59:22.800Z"
+      "fetchedAt": "2026-12-10T04:38:32.920Z"
     },
     "PLTR": {
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "fetchedAt": "2026-12-02T11:59:22.832Z"
+      "fetchedAt": "2026-12-10T04:38:32.980Z"
     },
     "COIN": {
       "type": "STOCK",
       "sector": "Financial Services",
       "industry": "Financial Data & Stock Exchanges",
-      "fetchedAt": "2026-12-02T11:59:22.865Z"
+      "fetchedAt": "2026-12-10T04:38:33.045Z"
     },
     "GOOGL": {
       "type": "STOCK",
       "sector": "Communication Services",
       "industry": "Internet Content & Information",
-      "fetchedAt": "2026-12-02T11:59:22.896Z"
+      "fetchedAt": "2026-12-10T04:38:33.108Z"
     },
     "META": {
       "type": "STOCK",
       "sector": "Communication Services",
       "industry": "Internet Content & Information",
-      "fetchedAt": "2026-12-02T11:59:22.929Z"
+      "fetchedAt": "2026-12-10T04:38:33.215Z"
     },
     "AMZN": {
       "type": "STOCK",
       "sector": "Consumer Cyclical",
       "industry": "Internet Retail",
-      "fetchedAt": "2026-12-02T11:59:22.964Z"
+      "fetchedAt": "2026-12-10T04:38:33.281Z"
     },
     "MSFT": {
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "fetchedAt": "2026-12-02T11:59:22.997Z"
+      "fetchedAt": "2026-12-10T04:38:33.382Z"
     },
     "AAPL": {
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Consumer Electronics",
-      "fetchedAt": "2026-12-02T11:59:23.031Z"
+      "fetchedAt": "2026-12-10T04:38:33.450Z"
     },
     "NFLX": {
       "type": "STOCK",
       "sector": "Communication Services",
       "industry": "Entertainment",
-      "fetchedAt": "2026-12-02T11:59:23.066Z"
+      "fetchedAt": "2026-12-10T04:38:33.519Z"
     },
     "XOM": {
       "type": "STOCK",
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
-      "fetchedAt": "2026-12-02T11:59:23.099Z"
+      "fetchedAt": "2026-12-10T04:38:33.588Z"
     },
     "SPY": {
       "type": "ETF",
@@ -1319,112 +1319,112 @@
         {
           "key": "technology",
           "name": "Technology",
-          "pct": 38.23
+          "pct": 35.790002
         },
         {
           "key": "financial_services",
           "name": "Financials",
-          "pct": 12.0299995
+          "pct": 12.45
         },
         {
           "key": "healthcare",
           "name": "Healthcare",
-          "pct": 10.25
+          "pct": 10.47
         },
         {
           "key": "consumer_cyclical",
           "name": "Consumer Cyclical",
-          "pct": 9.19
+          "pct": 9.950000000000001
         },
         {
           "key": "communication_services",
           "name": "Communications",
-          "pct": 8.42
+          "pct": 9.21
         },
         {
           "key": "industrials",
           "name": "Industrials",
-          "pct": 7.61
+          "pct": 7.79
         },
         {
           "key": "consumer_defensive",
           "name": "Consumer Staples",
-          "pct": 4.8800003
+          "pct": 5.13
         },
         {
           "key": "energy",
           "name": "Energy",
-          "pct": 3.9100002000000003
+          "pct": 3.56
         },
         {
           "key": "utilities",
           "name": "Utilities",
-          "pct": 2.09
+          "pct": 2.15
         },
         {
           "key": "realestate",
           "name": "Real Estate",
-          "pct": 1.7999999999999998
+          "pct": 1.87
         },
         {
           "key": "basic_materials",
           "name": "Materials",
-          "pct": 1.5800001000000001
+          "pct": 1.6199999999999999
         }
       ],
       "holdings": [
         {
           "symbol": "AAPL",
           "name": "Apple Inc",
-          "pct": 7.700690000000001
+          "pct": 8.15136
         },
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corp",
-          "pct": 7.582319999999999
+          "pct": 5.8246899999999995
         },
         {
           "symbol": "MSFT",
           "name": "Microsoft Corp",
-          "pct": 5.93322
+          "pct": 5.707940000000001
         },
         {
           "symbol": "AMZN",
           "name": "Amazon.com Inc",
-          "pct": 3.6118799999999998
+          "pct": 4.0069498
         },
         {
           "symbol": "GOOGL",
           "name": "Alphabet Inc Class A",
-          "pct": 2.5140800000000003
+          "pct": 2.73293
         },
         {
           "symbol": "AVGO",
           "name": "Broadcom Inc",
-          "pct": 2.37518
+          "pct": 2.43452
         },
         {
           "symbol": "META",
           "name": "Meta Platforms Inc Class A",
-          "pct": 2.0762897999999996
+          "pct": 2.20411
         },
         {
           "symbol": "GOOG",
           "name": "Alphabet Inc Class C",
-          "pct": 2.0247199
-        },
-        {
-          "symbol": "LLY",
-          "name": "Eli Lilly and Co",
-          "pct": 1.73671
+          "pct": 2.18834
         },
         {
           "symbol": "TSLA",
           "name": "Tesla Inc",
-          "pct": 1.7252099
+          "pct": 1.83976
+        },
+        {
+          "symbol": "LLY",
+          "name": "Eli Lilly and Co",
+          "pct": 1.7603400000000002
         }
       ],
-      "fetchedAt": "2026-12-02T11:59:23.135Z"
+      "fetchedAt": "2026-12-10T04:38:33.651Z"
     },
     "QQQ": {
       "type": "ETF",
@@ -1432,107 +1432,107 @@
         {
           "key": "technology",
           "name": "Technology",
-          "pct": 58.01
+          "pct": 54.269999999999996
         },
         {
           "key": "communication_services",
           "name": "Communications",
-          "pct": 11.09
+          "pct": 12.34
         },
         {
           "key": "consumer_cyclical",
           "name": "Consumer Cyclical",
-          "pct": 11.04
+          "pct": 12.149999000000001
         },
         {
           "key": "consumer_defensive",
           "name": "Consumer Staples",
-          "pct": 6.79
+          "pct": 7.4200004
         },
         {
           "key": "industrials",
           "name": "Industrials",
-          "pct": 5.2600004
+          "pct": 5.609999999999999
         },
         {
           "key": "healthcare",
           "name": "Healthcare",
-          "pct": 4.82
+          "pct": 5.17
         },
         {
           "key": "utilities",
           "name": "Utilities",
-          "pct": 1.17999995
+          "pct": 1.1900000000000002
         },
         {
           "key": "basic_materials",
           "name": "Materials",
-          "pct": 1.0699999999999998
+          "pct": 1.15
         },
         {
           "key": "energy",
           "name": "Energy",
-          "pct": 0.50999997
+          "pct": 0.47000000000000003
         },
         {
           "key": "financial_services",
           "name": "Financials",
-          "pct": 0.22
+          "pct": 0.23999999000000002
         }
       ],
       "holdings": [
         {
           "symbol": "AAPL",
           "name": "Apple Inc",
-          "pct": 8.15917
+          "pct": 8.80378
         },
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corp",
-          "pct": 8.0005705
+          "pct": 6.2649205
         },
         {
           "symbol": "MSFT",
           "name": "Microsoft Corp",
-          "pct": 6.286739600000001
-        },
-        {
-          "symbol": "MU",
-          "name": "Micron Technology Inc",
-          "pct": 4.47466
+          "pct": 6.1648401999999995
         },
         {
           "symbol": "AMZN",
           "name": "Amazon.com Inc",
-          "pct": 4.2053199999999995
-        },
-        {
-          "symbol": "AMD",
-          "name": "Advanced Micro Devices Inc",
-          "pct": 3.69033
+          "pct": 4.75579
         },
         {
           "symbol": "TSLA",
           "name": "Tesla Inc",
-          "pct": 3.40695
+          "pct": 3.7036800000000003
+        },
+        {
+          "symbol": "MU",
+          "name": "Micron Technology Inc",
+          "pct": 3.66849
+        },
+        {
+          "symbol": "AMD",
+          "name": "Advanced Micro Devices Inc",
+          "pct": 3.2852698
         },
         {
           "symbol": "META",
           "name": "Meta Platforms Inc Class A",
-          "pct": 2.9663898
+          "pct": 3.20989
         },
         {
           "symbol": "WMT",
           "name": "Walmart Inc",
-          "pct": 2.6898898
+          "pct": 2.97492
         },
         {
           "symbol": "GOOGL",
           "name": "Alphabet Inc Class A",
-          "pct": 2.6636802
+          "pct": 2.95144
         }
       ],
-      "fetchedAt": "2026-12-02T11:59:23.168Z"
+      "fetchedAt": "2026-12-10T04:38:33.714Z"
     },
     "IWM": {
       "type": "ETF",
@@ -1540,52 +1540,52 @@
         {
           "key": "healthcare",
           "name": "Healthcare",
-          "pct": 21.030001000000002
+          "pct": 21.91
         },
         {
           "key": "financial_services",
           "name": "Financials",
-          "pct": 18.190001
+          "pct": 18.08
         },
         {
           "key": "technology",
           "name": "Technology",
-          "pct": 14.02
+          "pct": 13.56
         },
         {
           "key": "industrials",
           "name": "Industrials",
-          "pct": 12.65
+          "pct": 12.790000000000001
         },
         {
           "key": "consumer_cyclical",
           "name": "Consumer Cyclical",
-          "pct": 9.08
-        },
-        {
-          "key": "energy",
-          "name": "Energy",
-          "pct": 6.760000400000001
+          "pct": 9.55
         },
         {
           "key": "realestate",
           "name": "Real Estate",
-          "pct": 6.5
+          "pct": 6.569999999999999
+        },
+        {
+          "key": "energy",
+          "name": "Energy",
+          "pct": 5.82
         },
         {
           "key": "basic_materials",
           "name": "Materials",
-          "pct": 4.1100003
+          "pct": 3.92
         },
         {
           "key": "utilities",
           "name": "Utilities",
-          "pct": 2.8499998
+          "pct": 2.9499999999999997
         },
         {
           "key": "consumer_defensive",
           "name": "Consumer Staples",
-          "pct": 2.5999999
+          "pct": 2.6300002
         },
         {
           "key": "communication_services",
@@ -1597,55 +1597,55 @@
         {
           "symbol": "GKOS",
           "name": "Glaukos Corp",
-          "pct": 0.46017
-        },
-        {
-          "symbol": "BTSG",
-          "name": "BrightSpring Health Services Inc",
-          "pct": 0.37843
+          "pct": 0.52128
         },
         {
           "symbol": "FROG",
           "name": "JFrog Ltd Ordinary Shares",
-          "pct": 0.34616
+          "pct": 0.44012
         },
         {
-          "symbol": "TWST",
-          "name": "Twist Bioscience Corp",
-          "pct": 0.33997
+          "symbol": "BTSG",
+          "name": "BrightSpring Health Services Inc",
+          "pct": 0.38420002
+        },
+        {
+          "symbol": "HZN",
+          "name": "Bright Horizon Energy Corp",
+          "pct": 0.38393
+        },
+        {
+          "symbol": "KYMR",
+          "name": "Kymera Therapeutics Inc Ordinary Shares",
+          "pct": 0.37342
+        },
+        {
+          "symbol": "TGTX",
+          "name": "TG Therapeutics Inc",
+          "pct": 0.34531
         },
         {
           "symbol": "MOG-A",
           "name": "Moog Inc Class A",
-          "pct": 0.3375
-        },
-        {
-          "symbol": "UMBF",
-          "name": "UMB Financial Corp",
-          "pct": 0.33387
+          "pct": 0.33691002
         },
         {
           "symbol": "VSAT",
           "name": "Viasat Inc",
-          "pct": 0.33331001
+          "pct": 0.32783
         },
         {
-          "symbol": "SM",
-          "name": "SM Energy Co",
-          "pct": 0.33111
+          "symbol": "UMBF",
+          "name": "UMB Financial Corp",
+          "pct": 0.32735
         },
         {
-          "symbol": "EAT",
-          "name": "Brinker International Inc",
-          "pct": 0.30978999999999995
-        },
-        {
-          "symbol": "RHP",
-          "name": "Ryman Hospitality Properties Inc",
-          "pct": 0.30308
+          "symbol": "PRAX",
+          "name": "Praxis Precision Medicines Inc Ordinary Shares",
+          "pct": 0.31988001
         }
       ],
-      "fetchedAt": "2026-12-02T11:59:23.199Z"
+      "fetchedAt": "2026-12-10T04:38:33.775Z"
     },
     "DIA": {
       "type": "ETF",
@@ -1653,102 +1653,102 @@
         {
           "key": "financial_services",
           "name": "Financials",
-          "pct": 27.1
+          "pct": 26.91
         },
         {
           "key": "technology",
           "name": "Technology",
-          "pct": 19.09
+          "pct": 17.899999
         },
         {
           "key": "healthcare",
           "name": "Healthcare",
-          "pct": 14.879999999999999
+          "pct": 14.44
         },
         {
           "key": "industrials",
           "name": "Industrials",
-          "pct": 13.63
+          "pct": 13.58
         },
         {
           "key": "consumer_cyclical",
           "name": "Consumer Cyclical",
-          "pct": 9.950000000000001
+          "pct": 10.86
         },
         {
           "key": "communication_services",
           "name": "Communications",
-          "pct": 4.4899996
+          "pct": 4.96
         },
         {
           "key": "consumer_defensive",
           "name": "Consumer Staples",
-          "pct": 4.35
+          "pct": 4.67
         },
         {
           "key": "basic_materials",
           "name": "Materials",
-          "pct": 3.82
+          "pct": 4.2
         },
         {
           "key": "energy",
           "name": "Energy",
-          "pct": 2.7
+          "pct": 2.48
         }
       ],
       "holdings": [
         {
           "symbol": "GS",
           "name": "The Goldman Sachs Group Inc",
-          "pct": 10.26266
+          "pct": 9.702191000000001
         },
         {
           "symbol": "CAT",
           "name": "Caterpillar Inc",
-          "pct": 7.1444504
+          "pct": 6.68533
         },
         {
           "symbol": "MSFT",
           "name": "Microsoft Corp",
-          "pct": 5.9875697
+          "pct": 5.69144
         },
         {
           "symbol": "AMGN",
           "name": "Amgen Inc",
-          "pct": 5.3462602
+          "pct": 5.44985
         },
         {
           "symbol": "V",
           "name": "Visa Inc Class A",
-          "pct": 4.7448803
-        },
-        {
-          "symbol": "UNH",
-          "name": "UnitedHealth Group Inc",
-          "pct": 4.6689300000000005
+          "pct": 5.0086297
         },
         {
           "symbol": "TRV",
           "name": "The Travelers Companies Inc",
-          "pct": 4.5456
-        },
-        {
-          "symbol": "AAPL",
-          "name": "Apple Inc",
-          "pct": 3.95374
-        },
-        {
-          "symbol": "JPM",
-          "name": "JPMorgan Chase & Co",
-          "pct": 3.86667
+          "pct": 4.7152899999999995
         },
         {
           "symbol": "SHW",
           "name": "Sherwin-Williams Co",
-          "pct": 3.81584
+          "pct": 4.2003497
+        },
+        {
+          "symbol": "HD",
+          "name": "The Home Depot Inc",
+          "pct": 4.1504696
+        },
+        {
+          "symbol": "UNH",
+          "name": "UnitedHealth Group Inc",
+          "pct": 4.1486003
+        },
+        {
+          "symbol": "AAPL",
+          "name": "Apple Inc",
+          "pct": 4.135399700000001
         }
       ],
-      "fetchedAt": "2026-12-02T11:59:23.230Z"
+      "fetchedAt": "2026-12-10T04:38:33.895Z"
     },
     "MDY": {
       "type": "ETF",
@@ -1861,7 +1861,7 @@
           "pct": 0.60612
         }
       ],
-      "fetchedAt": "2026-12-02T11:59:23.264Z"
+      "fetchedAt": "2026-12-10T04:38:33.955Z"
     },
     "XLF": {
       "type": "ETF",
@@ -1869,72 +1869,72 @@
         {
           "key": "financial_services",
           "name": "Financials",
-          "pct": 98.15
+          "pct": 98.12000400000001
         },
         {
           "key": "technology",
           "name": "Technology",
-          "pct": 1.5800001000000001
+          "pct": 1.6199999999999999
         },
         {
           "key": "industrials",
           "name": "Industrials",
-          "pct": 0.27
+          "pct": 0.26
         }
       ],
       "holdings": [
         {
           "symbol": "BRK-B",
           "name": "Berkshire Hathaway Inc Class B",
-          "pct": 12.676319999999999
+          "pct": 13.348389999999998
         },
         {
           "symbol": "JPM",
           "name": "JPMorgan Chase & Co",
-          "pct": 11.24048
+          "pct": 10.696
         },
         {
           "symbol": "V",
           "name": "Visa Inc Class A",
-          "pct": 8.84268
+          "pct": 9.1212794
         },
         {
           "symbol": "MA",
           "name": "Mastercard Inc Class A",
-          "pct": 6.47258
+          "pct": 6.70069
         },
         {
           "symbol": "BAC",
           "name": "Bank of America Corp",
-          "pct": 4.0805202
-        },
-        {
-          "symbol": "GS",
-          "name": "The Goldman Sachs Group Inc",
-          "pct": 3.26768
+          "pct": 3.94893
         },
         {
           "symbol": "WFC",
           "name": "Wells Fargo & Co",
-          "pct": 3.1642099999999997
+          "pct": 3.0726400000000003
+        },
+        {
+          "symbol": "GS",
+          "name": "The Goldman Sachs Group Inc",
+          "pct": 3.0192299
         },
         {
           "symbol": "MS",
           "name": "Morgan Stanley",
-          "pct": 2.76005
+          "pct": 2.5650201
         },
         {
           "symbol": "C",
           "name": "Citigroup Inc",
-          "pct": 2.58108
+          "pct": 2.45267
         },
         {
-          "symbol": "AXP",
-          "name": "American Express Co",
-          "pct": 2.1088801
+          "symbol": "BLK",
+          "name": "BlackRock Inc",
+          "pct": 2.09238
         }
       ],
-      "fetchedAt": "2026-12-02T11:59:23.297Z"
+      "fetchedAt": "2026-12-10T04:38:34.015Z"
     },
     "XLE": {
       "type": "ETF",
@@ -1949,55 +1949,55 @@
         {
           "symbol": "XOM",
           "name": "ExxonMobil Holdings Corp",
-          "pct": 24.29253
+          "pct": 23.5992
         },
         {
           "symbol": "CVX",
           "name": "Chevron Corp",
-          "pct": 18.293011
+          "pct": 18.54586
         },
         {
           "symbol": "COP",
           "name": "ConocoPhillips",
-          "pct": 7.2743
-        },
-        {
-          "symbol": "MPC",
-          "name": "Marathon Petroleum Corp",
-          "pct": 4.64119
+          "pct": 7.36627
         },
         {
           "symbol": "PSX",
           "name": "Phillips 66",
-          "pct": 4.52105
+          "pct": 4.4277299999999995
         },
         {
-          "symbol": "VLO",
-          "name": "Valero Energy Corp",
-          "pct": 4.28338
+          "symbol": "MPC",
+          "name": "Marathon Petroleum Corp",
+          "pct": 4.3685097
         },
         {
           "symbol": "WMB",
           "name": "Williams Companies Inc",
-          "pct": 4.1242
+          "pct": 4.22733
         },
         {
           "symbol": "EOG",
           "name": "EOG Resources Inc",
-          "pct": 4.067769999999999
+          "pct": 4.1936997
+        },
+        {
+          "symbol": "VLO",
+          "name": "Valero Energy Corp",
+          "pct": 4.1001603
         },
         {
           "symbol": "SLB",
           "name": "SLB Ltd",
-          "pct": 3.7364300000000004
+          "pct": 3.8702199999999998
         },
         {
-          "symbol": "TRGP",
-          "name": "Targa Resources Corp",
-          "pct": 3.1642099999999997
+          "symbol": "KMI",
+          "name": "Kinder Morgan Inc Class P",
+          "pct": 3.3067501999999998
         }
       ],
-      "fetchedAt": "2026-12-02T11:59:23.329Z"
+      "fetchedAt": "2026-12-10T04:38:34.075Z"
     },
     "XLV": {
       "type": "ETF",
@@ -2012,55 +2012,55 @@
         {
           "symbol": "LLY",
           "name": "Eli Lilly and Co",
-          "pct": 16.880961
+          "pct": 16.77038
         },
         {
           "symbol": "JNJ",
           "name": "Johnson & Johnson",
-          "pct": 9.79879
+          "pct": 9.81545
         },
         {
           "symbol": "ABBV",
           "name": "AbbVie Inc",
-          "pct": 7.755660000000001
+          "pct": 7.7323900000000005
         },
         {
           "symbol": "MRK",
           "name": "Merck & Co Inc",
-          "pct": 5.49029
+          "pct": 5.2721
         },
         {
           "symbol": "UNH",
           "name": "UnitedHealth Group Inc",
-          "pct": 5.43673
+          "pct": 4.7915
         },
         {
           "symbol": "TMO",
           "name": "Thermo Fisher Scientific Inc",
-          "pct": 3.8356099999999995
+          "pct": 3.8233499999999996
         },
         {
           "symbol": "AMGN",
           "name": "Amgen Inc",
-          "pct": 3.74966
+          "pct": 3.79127
         },
         {
           "symbol": "GILD",
           "name": "Gilead Sciences Inc",
-          "pct": 3.1498
+          "pct": 3.26285
         },
         {
           "symbol": "ABT",
           "name": "Abbott Laboratories",
-          "pct": 2.7350198
+          "pct": 2.76309
         },
         {
           "symbol": "PFE",
           "name": "Pfizer Inc",
-          "pct": 2.58899
+          "pct": 2.4494599999999997
         }
       ],
-      "fetchedAt": "2026-12-02T11:59:23.362Z"
+      "fetchedAt": "2026-12-10T04:38:34.136Z"
     },
     "XLI": {
       "type": "ETF",
@@ -2068,77 +2068,77 @@
         {
           "key": "industrials",
           "name": "Industrials",
-          "pct": 92.980003
+          "pct": 92.71000000000001
         },
         {
           "key": "technology",
           "name": "Technology",
-          "pct": 6.47
+          "pct": 6.69
         },
         {
           "key": "basic_materials",
           "name": "Materials",
-          "pct": 0.36000002
+          "pct": 0.38999999999999996
         },
         {
           "key": "consumer_cyclical",
           "name": "Consumer Cyclical",
-          "pct": 0.19
+          "pct": 0.21
         }
       ],
       "holdings": [
         {
           "symbol": "GE",
           "name": "GE Aerospace",
-          "pct": 5.8828402
-        },
-        {
-          "symbol": "CAT",
-          "name": "Caterpillar Inc",
-          "pct": 5.3779997
+          "pct": 6.49043
         },
         {
           "symbol": "RTX",
           "name": "RTX Corp",
-          "pct": 5.05899
+          "pct": 5.058540000000001
+        },
+        {
+          "symbol": "CAT",
+          "name": "Caterpillar Inc",
+          "pct": 4.96113
         },
         {
           "symbol": "GEV",
           "name": "GE Vernova Inc",
-          "pct": 4.29242
+          "pct": 3.8991301999999997
         },
         {
           "symbol": "UNP",
           "name": "Union Pacific Corp",
-          "pct": 3.3930197000000004
+          "pct": 3.3506500000000004
         },
         {
           "symbol": "DE",
           "name": "Deere & Co",
-          "pct": 3.1859100000000002
-        },
-        {
-          "symbol": "ETN",
-          "name": "Eaton Corp PLC",
-          "pct": 2.6996901
+          "pct": 3.11992
         },
         {
           "symbol": "BA",
           "name": "Boeing Co",
-          "pct": 2.5474
+          "pct": 2.54845
         },
         {
           "symbol": "UBER",
           "name": "Uber Technologies Inc",
-          "pct": 2.5039999
+          "pct": 2.53548
         },
         {
-          "symbol": "LMT",
-          "name": "Lockheed Martin Corp",
-          "pct": 2.4306
+          "symbol": "ETN",
+          "name": "Eaton Corp PLC",
+          "pct": 2.4207001999999997
+        },
+        {
+          "symbol": "ADP",
+          "name": "Automatic Data Processing Inc",
+          "pct": 2.36131
         }
       ],
-      "fetchedAt": "2026-12-02T11:59:23.395Z"
+      "fetchedAt": "2026-12-10T04:38:34.195Z"
     },
     "XLU": {
       "type": "ETF",
@@ -2153,55 +2153,55 @@
         {
           "symbol": "NEE",
           "name": "NextEra Energy Inc",
-          "pct": 12.76792
+          "pct": 12.9944
         },
         {
           "symbol": "SO",
           "name": "Southern Co",
-          "pct": 7.88232
+          "pct": 7.95854
         },
         {
           "symbol": "DUK",
           "name": "Duke Energy Corp",
-          "pct": 7.26261
+          "pct": 7.47877
         },
         {
           "symbol": "CEG",
           "name": "Constellation Energy Corp",
-          "pct": 6.3214995
+          "pct": 5.78834
         },
         {
           "symbol": "AEP",
           "name": "American Electric Power Co Inc",
-          "pct": 5.183119700000001
+          "pct": 5.067760000000001
         },
         {
           "symbol": "D",
           "name": "Dominion Energy Inc",
-          "pct": 4.284329700000001
+          "pct": 4.3921399999999995
         },
         {
           "symbol": "SRE",
           "name": "Sempra",
-          "pct": 4.11479
-        },
-        {
-          "symbol": "ETR",
-          "name": "Entergy Corp",
-          "pct": 3.7569698
+          "pct": 3.7791699999999997
         },
         {
           "symbol": "XEL",
           "name": "Xcel Energy Inc",
-          "pct": 3.6456000000000004
+          "pct": 3.6979100000000003
+        },
+        {
+          "symbol": "ETR",
+          "name": "Entergy Corp",
+          "pct": 3.68997
         },
         {
           "symbol": "EXC",
           "name": "Exelon Corp",
-          "pct": 3.4840500000000003
+          "pct": 3.4746397
         }
       ],
-      "fetchedAt": "2026-12-02T11:59:23.426Z"
+      "fetchedAt": "2026-12-10T04:38:34.253Z"
     },
     "XLP": {
       "type": "ETF",
@@ -2209,72 +2209,72 @@
         {
           "key": "consumer_defensive",
           "name": "Consumer Staples",
-          "pct": 97.029996
-        },
-        {
-          "key": "financial_services",
-          "name": "Financials",
-          "pct": 1.5
+          "pct": 97.150004
         },
         {
           "key": "consumer_cyclical",
           "name": "Consumer Cyclical",
-          "pct": 1.47
+          "pct": 1.46
+        },
+        {
+          "key": "financial_services",
+          "name": "Financials",
+          "pct": 1.38
         }
       ],
       "holdings": [
         {
           "symbol": "WMT",
           "name": "Walmart Inc",
-          "pct": 11.142489999999999
+          "pct": 11.54809
         },
         {
           "symbol": "COST",
           "name": "Costco Wholesale Corp",
-          "pct": 9.08775
+          "pct": 9.54232
         },
         {
           "symbol": "PG",
           "name": "Procter & Gamble Co",
-          "pct": 7.602589999999999
+          "pct": 8.01186
         },
         {
           "symbol": "KO",
           "name": "Coca-Cola Co",
-          "pct": 7.37478
+          "pct": 7.40358
         },
         {
           "symbol": "PM",
           "name": "Philip Morris International Inc",
-          "pct": 6.587659599999999
+          "pct": 5.6828997999999995
         },
         {
           "symbol": "MO",
           "name": "Altria Group Inc",
-          "pct": 4.6964597
+          "pct": 4.5286197
         },
         {
           "symbol": "CL",
           "name": "Colgate-Palmolive Co",
-          "pct": 4.422829999999999
-        },
-        {
-          "symbol": "MDLZ",
-          "name": "Mondelez International Inc Class A",
-          "pct": 4.2511202
-        },
-        {
-          "symbol": "PEP",
-          "name": "PepsiCo Inc",
-          "pct": 4.10559
+          "pct": 4.50984
         },
         {
           "symbol": "TGT",
           "name": "Target Corp",
-          "pct": 4.0047
+          "pct": 4.36643
+        },
+        {
+          "symbol": "MDLZ",
+          "name": "Mondelez International Inc Class A",
+          "pct": 4.31516
+        },
+        {
+          "symbol": "PEP",
+          "name": "PepsiCo Inc",
+          "pct": 4.1843699999999995
         }
       ],
-      "fetchedAt": "2026-12-02T11:59:23.459Z"
+      "fetchedAt": "2026-12-10T04:38:34.333Z"
     },
     "XLY": {
       "type": "ETF",
@@ -2282,67 +2282,67 @@
         {
           "key": "consumer_cyclical",
           "name": "Consumer Cyclical",
-          "pct": 98.81
+          "pct": 98.800004
         },
         {
           "key": "technology",
           "name": "Technology",
-          "pct": 1.1900000000000002
+          "pct": 1.2
         }
       ],
       "holdings": [
         {
           "symbol": "AMZN",
           "name": "Amazon.com Inc",
-          "pct": 21.289730000000002
+          "pct": 21.99239
         },
         {
           "symbol": "TSLA",
           "name": "Tesla Inc",
-          "pct": 18.784580000000002
+          "pct": 18.65274
         },
         {
           "symbol": "HD",
           "name": "The Home Depot Inc",
-          "pct": 5.47311
+          "pct": 5.667330000000001
         },
         {
           "symbol": "MCD",
           "name": "McDonald's Corp",
-          "pct": 4.45511
+          "pct": 4.6104398
         },
         {
           "symbol": "TJX",
           "name": "TJX Companies Inc",
-          "pct": 4.0739898
-        },
-        {
-          "symbol": "SBUX",
-          "name": "Starbucks Corp",
-          "pct": 3.10659
+          "pct": 3.86515
         },
         {
           "symbol": "LOW",
           "name": "Lowe's Companies Inc",
-          "pct": 3.0814999999999997
+          "pct": 3.34633
+        },
+        {
+          "symbol": "SBUX",
+          "name": "Starbucks Corp",
+          "pct": 3.14092
         },
         {
           "symbol": "BKNG",
           "name": "Booking Holdings Inc",
-          "pct": 2.9256498
+          "pct": 2.84021
         },
         {
           "symbol": "MAR",
           "name": "Marriott International Inc Class A",
-          "pct": 2.2430899
+          "pct": 2.26979
         },
         {
           "symbol": "HLT",
           "name": "Hilton Worldwide Holdings Inc",
-          "pct": 2.1103899999999998
+          "pct": 2.09339
         }
       ],
-      "fetchedAt": "2026-12-02T11:59:23.490Z"
+      "fetchedAt": "2026-12-10T04:38:34.395Z"
     },
     "XLB": {
       "type": "ETF",
@@ -2362,86 +2362,86 @@
         {
           "symbol": "LIN",
           "name": "Linde PLC",
-          "pct": 12.84254
+          "pct": 13.50171
         },
         {
           "symbol": "NEM",
           "name": "Newmont Corp",
-          "pct": 6.08575
+          "pct": 6.1427798
         },
         {
           "symbol": "VMC",
           "name": "Vulcan Materials Co",
-          "pct": 5.13588
+          "pct": 5.41564
         },
         {
           "symbol": "ECL",
           "name": "Ecolab Inc",
-          "pct": 5.07906
-        },
-        {
-          "symbol": "APD",
-          "name": "Air Products and Chemicals Inc",
-          "pct": 4.89068
-        },
-        {
-          "symbol": "MLM",
-          "name": "Martin Marietta Materials Inc",
-          "pct": 4.86045
-        },
-        {
-          "symbol": "FCX",
-          "name": "Freeport-McMoRan Inc",
-          "pct": 4.86001
-        },
-        {
-          "symbol": "NUE",
-          "name": "Nucor Corp",
-          "pct": 4.84558
-        },
-        {
-          "symbol": "STLD",
-          "name": "Steel Dynamics Inc",
-          "pct": 4.75492
+          "pct": 5.2927
         },
         {
           "symbol": "SHW",
           "name": "Sherwin-Williams Co",
-          "pct": 4.73353
+          "pct": 5.21633
+        },
+        {
+          "symbol": "CRH",
+          "name": "CRH PLC",
+          "pct": 5.0229702000000005
+        },
+        {
+          "symbol": "APD",
+          "name": "Air Products and Chemicals Inc",
+          "pct": 5.01372
+        },
+        {
+          "symbol": "MLM",
+          "name": "Martin Marietta Materials Inc",
+          "pct": 4.9886398
+        },
+        {
+          "symbol": "NUE",
+          "name": "Nucor Corp",
+          "pct": 4.6690700000000005
+        },
+        {
+          "symbol": "STLD",
+          "name": "Steel Dynamics Inc",
+          "pct": 4.24138
         }
       ],
-      "fetchedAt": "2026-12-02T11:59:23.524Z"
+      "fetchedAt": "2026-12-10T04:38:34.454Z"
     },
     "GLD": {
       "type": "ETF",
       "sectors": [],
       "holdings": [],
-      "fetchedAt": "2026-12-02T11:59:23.559Z"
+      "fetchedAt": "2026-12-10T04:38:34.517Z"
     },
     "TLT": {
       "type": "ETF",
       "sectors": [],
       "holdings": [],
-      "fetchedAt": "2026-12-02T11:59:23.595Z"
+      "fetchedAt": "2026-12-10T04:38:34.578Z"
     },
     "SLV": {
       "type": "ETF",
       "sectors": [],
       "holdings": [],
-      "fetchedAt": "2026-12-02T11:59:23.628Z"
+      "fetchedAt": "2026-12-10T04:38:34.637Z"
     },
     "USO": {
       "type": "ETF",
       "sectors": [],
       "holdings": [],
-      "fetchedAt": "2026-12-02T11:59:23.661Z"
+      "fetchedAt": "2026-12-10T04:38:34.700Z"
     },
     "UNG": {
       "type": "ETF",
       "sectors": [],
       "holdings": [],
-      "fetchedAt": "2026-12-02T11:59:23.694Z"
+      "fetchedAt": "2026-12-10T04:38:34.758Z"
     }
   },
-  "lastRun": "2026-12-05T09:58:50.867Z"
+  "lastRun": "2026-12-10T04:38:34.758Z"
 }
