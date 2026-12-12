@@ -4,79 +4,79 @@
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Semiconductors",
-      "fetchedAt": "2026-12-05T09:58:48.426Z"
+      "fetchedAt": "2026-12-12T16:16:49.748Z"
     },
     "GFS": {
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Semiconductors",
-      "fetchedAt": "2026-12-05T09:58:48.514Z"
+      "fetchedAt": "2026-12-12T16:16:49.833Z"
     },
     "LHX": {
       "type": "STOCK",
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
-      "fetchedAt": "2026-12-05T09:58:48.602Z"
+      "fetchedAt": "2026-12-12T16:16:49.921Z"
     },
     "MP": {
       "type": "STOCK",
       "sector": "Basic Materials",
       "industry": "Other Industrial Metals & Mining",
-      "fetchedAt": "2026-12-05T09:58:48.689Z"
+      "fetchedAt": "2026-12-12T16:16:50.007Z"
     },
     "LAC": {
       "type": "STOCK",
       "sector": "Basic Materials",
       "industry": "Other Industrial Metals & Mining",
-      "fetchedAt": "2026-12-05T09:58:48.775Z"
+      "fetchedAt": "2026-12-12T16:16:50.094Z"
     },
     "TMQ": {
       "type": "STOCK",
       "sector": "Basic Materials",
       "industry": "Other Industrial Metals & Mining",
-      "fetchedAt": "2026-12-05T09:58:48.864Z"
+      "fetchedAt": "2026-12-12T16:16:50.178Z"
     },
     "QBTS": {
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Computer Hardware",
-      "fetchedAt": "2026-12-05T09:58:48.952Z"
+      "fetchedAt": "2026-12-12T16:16:50.263Z"
     },
     "RGTI": {
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Computer Hardware",
-      "fetchedAt": "2026-12-05T09:58:49.042Z"
+      "fetchedAt": "2026-12-12T16:16:50.350Z"
     },
     "IBM": {
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Information Technology Services",
-      "fetchedAt": "2026-12-05T09:58:49.130Z"
+      "fetchedAt": "2026-12-12T16:16:50.437Z"
     },
     "USAR": {
       "type": "STOCK",
       "sector": "Basic Materials",
       "industry": "Other Industrial Metals & Mining",
-      "fetchedAt": "2026-12-05T09:58:49.218Z"
+      "fetchedAt": "2026-12-12T16:16:50.525Z"
     },
     "ALMU": {
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Semiconductors",
-      "fetchedAt": "2026-12-05T09:58:49.307Z"
+      "fetchedAt": "2026-12-12T16:16:50.611Z"
     },
     "NVDA": {
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Semiconductors",
-      "fetchedAt": "2026-12-05T09:58:49.396Z"
+      "fetchedAt": "2026-12-12T16:16:50.703Z"
     },
     "AMD": {
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Semiconductors",
-      "fetchedAt": "2026-12-05T09:58:49.484Z"
+      "fetchedAt": "2026-12-12T16:16:50.793Z"
     },
     "SOXX": {
       "type": "ETF",
@@ -139,7 +139,7 @@
           "pct": 4.21912
         }
       ],
-      "fetchedAt": "2026-12-05T09:58:50.607Z"
+      "fetchedAt": "2026-12-12T16:16:51.996Z"
     },
     "SMH": {
       "type": "ETF",
@@ -202,7 +202,7 @@
           "pct": 4.1335
         }
       ],
-      "fetchedAt": "2026-12-05T09:58:50.521Z"
+      "fetchedAt": "2026-12-12T16:16:51.907Z"
     },
     "XLK": {
       "type": "ETF",
@@ -265,7 +265,7 @@
           "pct": 2.00405
         }
       ],
-      "fetchedAt": "2026-12-05T09:58:50.781Z"
+      "fetchedAt": "2026-12-12T16:16:52.173Z"
     },
     "XSD": {
       "type": "ETF",
@@ -333,7 +333,7 @@
           "pct": 3.03315
         }
       ],
-      "fetchedAt": "2026-12-05T09:58:50.867Z"
+      "fetchedAt": "2026-12-12T16:16:52.260Z"
     },
     "PSI": {
       "type": "ETF",
@@ -396,7 +396,7 @@
           "pct": 3.47316
         }
       ],
-      "fetchedAt": "2026-12-05T09:58:50.176Z"
+      "fetchedAt": "2026-12-12T16:16:51.558Z"
     },
     "ITA": {
       "type": "ETF",
@@ -459,7 +459,7 @@
           "pct": 3.75439
         }
       ],
-      "fetchedAt": "2026-12-05T09:58:49.743Z"
+      "fetchedAt": "2026-12-12T16:16:51.115Z"
     },
     "XAR": {
       "type": "ETF",
@@ -522,7 +522,7 @@
           "pct": 3.2414199999999997
         }
       ],
-      "fetchedAt": "2026-12-05T09:58:50.694Z"
+      "fetchedAt": "2026-12-12T16:16:52.084Z"
     },
     "PPA": {
       "type": "ETF",
@@ -595,7 +595,7 @@
           "pct": 3.6012500000000003
         }
       ],
-      "fetchedAt": "2026-12-05T09:58:50.087Z"
+      "fetchedAt": "2026-12-12T16:16:51.470Z"
     },
     "REMX": {
       "type": "ETF",
@@ -658,7 +658,7 @@
           "pct": 3.4913100000000004
         }
       ],
-      "fetchedAt": "2026-12-05T09:58:50.348Z"
+      "fetchedAt": "2026-12-12T16:16:51.730Z"
     },
     "PICK": {
       "type": "ETF",
@@ -736,7 +736,7 @@
           "pct": 2.1327801
         }
       ],
-      "fetchedAt": "2026-12-05T09:58:50.003Z"
+      "fetchedAt": "2026-12-12T16:16:51.374Z"
     },
     "LIT": {
       "type": "ETF",
@@ -814,7 +814,7 @@
           "pct": 3.67822
         }
       ],
-      "fetchedAt": "2026-12-05T09:58:49.916Z"
+      "fetchedAt": "2026-12-12T16:16:51.288Z"
     },
     "BATT": {
       "type": "ETF",
@@ -892,7 +892,7 @@
           "pct": 2.1909
         }
       ],
-      "fetchedAt": "2026-12-05T09:58:49.657Z"
+      "fetchedAt": "2026-12-12T16:16:50.965Z"
     },
     "SIL": {
       "type": "ETF",
@@ -955,7 +955,7 @@
           "pct": 3.18361
         }
       ],
-      "fetchedAt": "2026-12-05T09:58:50.435Z"
+      "fetchedAt": "2026-12-12T16:16:51.817Z"
     },
     "QTUM": {
       "type": "ETF",
@@ -1038,7 +1038,7 @@
           "pct": 1.6929701
         }
       ],
-      "fetchedAt": "2026-12-05T09:58:50.262Z"
+      "fetchedAt": "2026-12-12T16:16:51.645Z"
     },
     "KOMP": {
       "type": "ETF",
@@ -1146,7 +1146,7 @@
           "pct": 0.72329002
         }
       ],
-      "fetchedAt": "2026-12-05T09:58:49.831Z"
+      "fetchedAt": "2026-12-12T16:16:51.200Z"
     },
     "ARKQ": {
       "type": "ETF",
@@ -1239,7 +1239,7 @@
           "pct": 3.4156899999999997
         }
       ],
-      "fetchedAt": "2026-12-05T09:58:49.569Z"
+      "fetchedAt": "2026-12-12T16:16:50.881Z"
     },
     "MU": {
       "type": "STOCK",
@@ -2443,5 +2443,5 @@
       "fetchedAt": "2026-12-10T04:38:34.758Z"
     }
   },
-  "lastRun": "2026-12-10T04:38:34.758Z"
+  "lastRun": "2026-12-12T16:16:52.260Z"
 }
