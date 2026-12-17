@@ -1245,73 +1245,73 @@
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Semiconductors",
-      "fetchedAt": "2026-12-10T04:38:32.796Z"
+      "fetchedAt": "2026-12-17T18:39:49.123Z"
     },
     "AVGO": {
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Semiconductors",
-      "fetchedAt": "2026-12-10T04:38:32.859Z"
+      "fetchedAt": "2026-12-17T18:39:49.169Z"
     },
     "TSLA": {
       "type": "STOCK",
       "sector": "Consumer Cyclical",
       "industry": "Auto Manufacturers",
-      "fetchedAt": "2026-12-10T04:38:32.920Z"
+      "fetchedAt": "2026-12-17T18:39:49.217Z"
     },
     "PLTR": {
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "fetchedAt": "2026-12-10T04:38:32.980Z"
+      "fetchedAt": "2026-12-17T18:39:49.264Z"
     },
     "COIN": {
       "type": "STOCK",
       "sector": "Financial Services",
       "industry": "Financial Data & Stock Exchanges",
-      "fetchedAt": "2026-12-10T04:38:33.045Z"
+      "fetchedAt": "2026-12-17T18:39:49.320Z"
     },
     "GOOGL": {
       "type": "STOCK",
       "sector": "Communication Services",
       "industry": "Internet Content & Information",
-      "fetchedAt": "2026-12-10T04:38:33.108Z"
+      "fetchedAt": "2026-12-17T18:39:49.368Z"
     },
     "META": {
       "type": "STOCK",
       "sector": "Communication Services",
       "industry": "Internet Content & Information",
-      "fetchedAt": "2026-12-10T04:38:33.215Z"
+      "fetchedAt": "2026-12-17T18:39:49.415Z"
     },
     "AMZN": {
       "type": "STOCK",
       "sector": "Consumer Cyclical",
       "industry": "Internet Retail",
-      "fetchedAt": "2026-12-10T04:38:33.281Z"
+      "fetchedAt": "2026-12-17T18:39:49.462Z"
     },
     "MSFT": {
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "fetchedAt": "2026-12-10T04:38:33.382Z"
+      "fetchedAt": "2026-12-17T18:39:49.511Z"
     },
     "AAPL": {
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Consumer Electronics",
-      "fetchedAt": "2026-12-10T04:38:33.450Z"
+      "fetchedAt": "2026-12-17T18:39:49.605Z"
     },
     "NFLX": {
       "type": "STOCK",
       "sector": "Communication Services",
       "industry": "Entertainment",
-      "fetchedAt": "2026-12-10T04:38:33.519Z"
+      "fetchedAt": "2026-12-17T18:39:49.653Z"
     },
     "XOM": {
       "type": "STOCK",
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
-      "fetchedAt": "2026-12-10T04:38:33.588Z"
+      "fetchedAt": "2026-12-17T18:39:49.704Z"
     },
     "SPY": {
       "type": "ETF",
@@ -1424,7 +1424,7 @@
           "pct": 1.7603400000000002
         }
       ],
-      "fetchedAt": "2026-12-10T04:38:33.651Z"
+      "fetchedAt": "2026-12-17T18:39:49.763Z"
     },
     "QQQ": {
       "type": "ETF",
@@ -1532,7 +1532,7 @@
           "pct": 2.95144
         }
       ],
-      "fetchedAt": "2026-12-10T04:38:33.714Z"
+      "fetchedAt": "2026-12-17T18:39:49.810Z"
     },
     "IWM": {
       "type": "ETF",
@@ -1645,7 +1645,7 @@
           "pct": 0.31988001
         }
       ],
-      "fetchedAt": "2026-12-10T04:38:33.775Z"
+      "fetchedAt": "2026-12-17T18:39:49.858Z"
     },
     "DIA": {
       "type": "ETF",
@@ -1748,7 +1748,7 @@
           "pct": 4.135399700000001
         }
       ],
-      "fetchedAt": "2026-12-10T04:38:33.895Z"
+      "fetchedAt": "2026-12-17T18:39:49.906Z"
     },
     "MDY": {
       "type": "ETF",
@@ -1756,112 +1756,112 @@
         {
           "key": "industrials",
           "name": "Industrials",
-          "pct": 22.209999
+          "pct": 22.02
         },
         {
           "key": "technology",
           "name": "Technology",
-          "pct": 18.120001
+          "pct": 14.52
         },
         {
           "key": "financial_services",
           "name": "Financials",
-          "pct": 13.58
+          "pct": 14.24
         },
         {
           "key": "healthcare",
           "name": "Healthcare",
-          "pct": 10.4499996
+          "pct": 11.359999
         },
         {
           "key": "consumer_cyclical",
           "name": "Consumer Cyclical",
-          "pct": 10.12
+          "pct": 11.26
         },
         {
           "key": "realestate",
           "name": "Real Estate",
-          "pct": 7.85
-        },
-        {
-          "key": "energy",
-          "name": "Energy",
-          "pct": 5.25
+          "pct": 8.25
         },
         {
           "key": "basic_materials",
           "name": "Materials",
-          "pct": 4.8699997
+          "pct": 5.45
+        },
+        {
+          "key": "energy",
+          "name": "Energy",
+          "pct": 5.239999699999999
         },
         {
           "key": "consumer_defensive",
           "name": "Consumer Staples",
-          "pct": 3.2
+          "pct": 3.45
         },
         {
           "key": "utilities",
           "name": "Utilities",
-          "pct": 2.8299998
+          "pct": 3.1300000000000003
         },
         {
           "key": "communication_services",
           "name": "Communications",
-          "pct": 1.52
+          "pct": 1.09
         }
       ],
       "holdings": [
         {
-          "symbol": "TWLO",
-          "name": "Twilio Inc Class A",
-          "pct": 1.3255599999999998
+          "symbol": "ATI",
+          "name": "ATI Inc",
+          "pct": 0.75273
         },
         {
-          "symbol": "OKTA",
-          "name": "Okta Inc Class A",
-          "pct": 1.0252000000000001
+          "symbol": "USFD",
+          "name": "US Foods Holding Corp",
+          "pct": 0.7195199999999999
+        },
+        {
+          "symbol": "ROIV",
+          "name": "Roivant Sciences Ltd Ordinary Shares",
+          "pct": 0.71698
         },
         {
           "symbol": "FTI",
           "name": "TechnipFMC PLC",
-          "pct": 0.7861
-        },
-        {
-          "symbol": "NVT",
-          "name": "nVent Electric PLC",
-          "pct": 0.76607
-        },
-        {
-          "symbol": "ATI",
-          "name": "ATI Inc",
-          "pct": 0.76116
-        },
-        {
-          "symbol": "ENTG",
-          "name": "Entegris Inc",
-          "pct": 0.69475
+          "pct": 0.70953
         },
         {
           "symbol": "UTHR",
           "name": "United Therapeutics Corp",
-          "pct": 0.68594003
-        },
-        {
-          "symbol": "XPO",
-          "name": "XPO Inc",
-          "pct": 0.60811
+          "pct": 0.70603
         },
         {
           "symbol": "THC",
           "name": "Tenet Healthcare Corp",
-          "pct": 0.6073000000000001
+          "pct": 0.6733699999999999
         },
         {
-          "symbol": "SNX",
-          "name": "TD Synnex Corp",
-          "pct": 0.60612
+          "symbol": "ENTG",
+          "name": "Entegris Inc",
+          "pct": 0.6639499999999999
+        },
+        {
+          "symbol": "RS",
+          "name": "Reliance Inc",
+          "pct": 0.63883
+        },
+        {
+          "symbol": "XPO",
+          "name": "XPO Inc",
+          "pct": 0.63615
+        },
+        {
+          "symbol": "RGLD",
+          "name": "Royal Gold Inc",
+          "pct": 0.63521997
         }
       ],
-      "fetchedAt": "2026-12-10T04:38:33.955Z"
+      "fetchedAt": "2026-12-17T18:39:49.958Z"
     },
     "XLF": {
       "type": "ETF",
@@ -1934,7 +1934,7 @@
           "pct": 2.09238
         }
       ],
-      "fetchedAt": "2026-12-10T04:38:34.015Z"
+      "fetchedAt": "2026-12-17T18:39:50.011Z"
     },
     "XLE": {
       "type": "ETF",
@@ -1997,7 +1997,7 @@
           "pct": 3.3067501999999998
         }
       ],
-      "fetchedAt": "2026-12-10T04:38:34.075Z"
+      "fetchedAt": "2026-12-17T18:39:50.060Z"
     },
     "XLV": {
       "type": "ETF",
@@ -2060,7 +2060,7 @@
           "pct": 2.4494599999999997
         }
       ],
-      "fetchedAt": "2026-12-10T04:38:34.136Z"
+      "fetchedAt": "2026-12-17T18:39:50.117Z"
     },
     "XLI": {
       "type": "ETF",
@@ -2138,7 +2138,7 @@
           "pct": 2.36131
         }
       ],
-      "fetchedAt": "2026-12-10T04:38:34.195Z"
+      "fetchedAt": "2026-12-17T18:39:50.212Z"
     },
     "XLU": {
       "type": "ETF",
@@ -2201,7 +2201,7 @@
           "pct": 3.4746397
         }
       ],
-      "fetchedAt": "2026-12-10T04:38:34.253Z"
+      "fetchedAt": "2026-12-17T18:39:50.264Z"
     },
     "XLP": {
       "type": "ETF",
@@ -2274,7 +2274,7 @@
           "pct": 4.1843699999999995
         }
       ],
-      "fetchedAt": "2026-12-10T04:38:34.333Z"
+      "fetchedAt": "2026-12-17T18:39:50.326Z"
     },
     "XLY": {
       "type": "ETF",
@@ -2342,7 +2342,7 @@
           "pct": 2.09339
         }
       ],
-      "fetchedAt": "2026-12-10T04:38:34.395Z"
+      "fetchedAt": "2026-12-17T18:39:50.375Z"
     },
     "XLB": {
       "type": "ETF",
@@ -2410,38 +2410,38 @@
           "pct": 4.24138
         }
       ],
-      "fetchedAt": "2026-12-10T04:38:34.454Z"
+      "fetchedAt": "2026-12-17T18:39:50.432Z"
     },
     "GLD": {
       "type": "ETF",
       "sectors": [],
       "holdings": [],
-      "fetchedAt": "2026-12-10T04:38:34.517Z"
+      "fetchedAt": "2026-12-17T18:39:50.479Z"
     },
     "TLT": {
       "type": "ETF",
       "sectors": [],
       "holdings": [],
-      "fetchedAt": "2026-12-10T04:38:34.578Z"
+      "fetchedAt": "2026-12-17T18:39:50.531Z"
     },
     "SLV": {
       "type": "ETF",
       "sectors": [],
       "holdings": [],
-      "fetchedAt": "2026-12-10T04:38:34.637Z"
+      "fetchedAt": "2026-12-17T18:39:50.594Z"
     },
     "USO": {
       "type": "ETF",
       "sectors": [],
       "holdings": [],
-      "fetchedAt": "2026-12-10T04:38:34.700Z"
+      "fetchedAt": "2026-12-17T18:39:50.645Z"
     },
     "UNG": {
       "type": "ETF",
       "sectors": [],
       "holdings": [],
-      "fetchedAt": "2026-12-10T04:38:34.758Z"
+      "fetchedAt": "2026-12-17T18:39:50.692Z"
     }
   },
-  "lastRun": "2026-12-12T16:16:52.260Z"
+  "lastRun": "2026-12-17T18:39:50.692Z"
 }
