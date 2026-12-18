@@ -1,11 +1,11 @@
 {
   "weeklyPnL": {
     "startDate": "2026-11-16T23:02:14.561Z",
-    "realized": -2670
+    "realized": -2541
   },
   "monthlyPnL": {
     "startDate": "2026-12-01T04:15:34.657Z",
-    "realized": -2670
+    "realized": -2541
   },
   "ivHistory": {
     "XLF": [
@@ -731,7 +731,7 @@
       },
       {
         "date": "2026-12-18",
-        "iv": 0.9904299190302435
+        "iv": 0.9228610194590524
       }
     ],
     "XLP": [
