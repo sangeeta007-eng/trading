@@ -4,79 +4,79 @@
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Semiconductors",
-      "fetchedAt": "2026-12-12T16:16:49.748Z"
+      "fetchedAt": "2026-12-20T07:24:30.659Z"
     },
     "GFS": {
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Semiconductors",
-      "fetchedAt": "2026-12-12T16:16:49.833Z"
+      "fetchedAt": "2026-12-20T07:24:30.709Z"
     },
     "LHX": {
       "type": "STOCK",
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
-      "fetchedAt": "2026-12-12T16:16:49.921Z"
+      "fetchedAt": "2026-12-20T07:24:30.757Z"
     },
     "MP": {
       "type": "STOCK",
       "sector": "Basic Materials",
       "industry": "Other Industrial Metals & Mining",
-      "fetchedAt": "2026-12-12T16:16:50.007Z"
+      "fetchedAt": "2026-12-20T07:24:30.805Z"
     },
     "LAC": {
       "type": "STOCK",
       "sector": "Basic Materials",
       "industry": "Other Industrial Metals & Mining",
-      "fetchedAt": "2026-12-12T16:16:50.094Z"
+      "fetchedAt": "2026-12-20T07:24:30.860Z"
     },
     "TMQ": {
       "type": "STOCK",
       "sector": "Basic Materials",
       "industry": "Other Industrial Metals & Mining",
-      "fetchedAt": "2026-12-12T16:16:50.178Z"
+      "fetchedAt": "2026-12-20T07:24:30.908Z"
     },
     "QBTS": {
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Computer Hardware",
-      "fetchedAt": "2026-12-12T16:16:50.263Z"
+      "fetchedAt": "2026-12-20T07:24:30.955Z"
     },
     "RGTI": {
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Computer Hardware",
-      "fetchedAt": "2026-12-12T16:16:50.350Z"
+      "fetchedAt": "2026-12-20T07:24:31.004Z"
     },
     "IBM": {
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Information Technology Services",
-      "fetchedAt": "2026-12-12T16:16:50.437Z"
+      "fetchedAt": "2026-12-20T07:24:31.053Z"
     },
     "USAR": {
       "type": "STOCK",
       "sector": "Basic Materials",
       "industry": "Other Industrial Metals & Mining",
-      "fetchedAt": "2026-12-12T16:16:50.525Z"
+      "fetchedAt": "2026-12-20T07:24:31.100Z"
     },
     "ALMU": {
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Semiconductors",
-      "fetchedAt": "2026-12-12T16:16:50.611Z"
+      "fetchedAt": "2026-12-20T07:24:31.146Z"
     },
     "NVDA": {
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Semiconductors",
-      "fetchedAt": "2026-12-12T16:16:50.703Z"
+      "fetchedAt": "2026-12-20T07:24:31.198Z"
     },
     "AMD": {
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Semiconductors",
-      "fetchedAt": "2026-12-12T16:16:50.793Z"
+      "fetchedAt": "2026-12-20T07:24:31.249Z"
     },
     "SOXX": {
       "type": "ETF",
@@ -139,7 +139,7 @@
           "pct": 4.21912
         }
       ],
-      "fetchedAt": "2026-12-12T16:16:51.996Z"
+      "fetchedAt": "2026-12-20T07:24:31.959Z"
     },
     "SMH": {
       "type": "ETF",
@@ -202,7 +202,7 @@
           "pct": 4.1335
         }
       ],
-      "fetchedAt": "2026-12-12T16:16:51.907Z"
+      "fetchedAt": "2026-12-20T07:24:31.910Z"
     },
     "XLK": {
       "type": "ETF",
@@ -265,7 +265,7 @@
           "pct": 2.00405
         }
       ],
-      "fetchedAt": "2026-12-12T16:16:52.173Z"
+      "fetchedAt": "2026-12-20T07:24:32.057Z"
     },
     "XSD": {
       "type": "ETF",
@@ -333,7 +333,7 @@
           "pct": 3.03315
         }
       ],
-      "fetchedAt": "2026-12-12T16:16:52.260Z"
+      "fetchedAt": "2026-12-20T07:24:32.106Z"
     },
     "PSI": {
       "type": "ETF",
@@ -396,7 +396,7 @@
           "pct": 3.47316
         }
       ],
-      "fetchedAt": "2026-12-12T16:16:51.558Z"
+      "fetchedAt": "2026-12-20T07:24:31.710Z"
     },
     "ITA": {
       "type": "ETF",
@@ -459,7 +459,7 @@
           "pct": 3.75439
         }
       ],
-      "fetchedAt": "2026-12-12T16:16:51.115Z"
+      "fetchedAt": "2026-12-20T07:24:31.455Z"
     },
     "XAR": {
       "type": "ETF",
@@ -474,55 +474,55 @@
         {
           "symbol": "LMT",
           "name": "Lockheed Martin Corp",
-          "pct": 3.62719
+          "pct": 3.62585
         },
         {
           "symbol": "HEI",
           "name": "Heico Corp",
-          "pct": 3.4129199999999997
+          "pct": 3.4116599999999995
         },
         {
           "symbol": "SARO",
           "name": "StandardAero Inc",
-          "pct": 3.40632
+          "pct": 3.4050502000000002
         },
         {
           "symbol": "HONA",
           "name": "Honeywell Aerospace Inc",
-          "pct": 3.3856202
+          "pct": 3.38436
         },
         {
           "symbol": "HII",
           "name": "Huntington Ingalls Industries Inc",
-          "pct": 3.3763397
+          "pct": 3.3750802
         },
         {
           "symbol": "NOC",
           "name": "Northrop Grumman Corp",
-          "pct": 3.37495
+          "pct": 3.3737000000000004
         },
         {
           "symbol": "LHX",
           "name": "L3Harris Technologies Inc",
-          "pct": 3.32646
+          "pct": 3.32523
         },
         {
           "symbol": "TDG",
           "name": "TransDigm Group Inc",
-          "pct": 3.2776102000000003
+          "pct": 3.2763902
         },
         {
           "symbol": "WWD",
           "name": "Woodward Inc",
-          "pct": 3.2679300000000002
+          "pct": 3.26672
         },
         {
           "symbol": "TXT",
           "name": "Textron Inc",
-          "pct": 3.2414199999999997
+          "pct": 3.2402102000000004
         }
       ],
-      "fetchedAt": "2026-12-12T16:16:52.084Z"
+      "fetchedAt": "2026-12-20T07:24:32.008Z"
     },
     "PPA": {
       "type": "ETF",
@@ -595,7 +595,7 @@
           "pct": 3.6012500000000003
         }
       ],
-      "fetchedAt": "2026-12-12T16:16:51.470Z"
+      "fetchedAt": "2026-12-20T07:24:31.662Z"
     },
     "REMX": {
       "type": "ETF",
@@ -658,7 +658,7 @@
           "pct": 3.4913100000000004
         }
       ],
-      "fetchedAt": "2026-12-12T16:16:51.730Z"
+      "fetchedAt": "2026-12-20T07:24:31.811Z"
     },
     "PICK": {
       "type": "ETF",
@@ -736,7 +736,7 @@
           "pct": 2.1327801
         }
       ],
-      "fetchedAt": "2026-12-12T16:16:51.374Z"
+      "fetchedAt": "2026-12-20T07:24:31.614Z"
     },
     "LIT": {
       "type": "ETF",
@@ -814,7 +814,7 @@
           "pct": 3.67822
         }
       ],
-      "fetchedAt": "2026-12-12T16:16:51.288Z"
+      "fetchedAt": "2026-12-20T07:24:31.558Z"
     },
     "BATT": {
       "type": "ETF",
@@ -892,7 +892,7 @@
           "pct": 2.1909
         }
       ],
-      "fetchedAt": "2026-12-12T16:16:50.965Z"
+      "fetchedAt": "2026-12-20T07:24:31.377Z"
     },
     "SIL": {
       "type": "ETF",
@@ -955,7 +955,7 @@
           "pct": 3.18361
         }
       ],
-      "fetchedAt": "2026-12-12T16:16:51.817Z"
+      "fetchedAt": "2026-12-20T07:24:31.862Z"
     },
     "QTUM": {
       "type": "ETF",
@@ -1038,7 +1038,7 @@
           "pct": 1.6929701
         }
       ],
-      "fetchedAt": "2026-12-12T16:16:51.645Z"
+      "fetchedAt": "2026-12-20T07:24:31.763Z"
     },
     "KOMP": {
       "type": "ETF",
@@ -1146,7 +1146,7 @@
           "pct": 0.72329002
         }
       ],
-      "fetchedAt": "2026-12-12T16:16:51.200Z"
+      "fetchedAt": "2026-12-20T07:24:31.504Z"
     },
     "ARKQ": {
       "type": "ETF",
@@ -1191,55 +1191,55 @@
         {
           "symbol": "TSLA",
           "name": "Tesla Inc",
-          "pct": 14.43798
+          "pct": 14.435880000000001
         },
         {
           "symbol": "SPCX",
           "name": "Space Exploration Technologies Corp Class A",
-          "pct": 10.25426
+          "pct": 10.2527596
         },
         {
           "symbol": "KTOS",
           "name": "Kratos Defense & Security Solutions Inc",
-          "pct": 4.782780300000001
+          "pct": 4.7820903
         },
         {
           "symbol": "NVDA",
           "name": "NVIDIA Corp",
-          "pct": 4.650180000000001
+          "pct": 4.6494998
         },
         {
           "symbol": "RKLB",
           "name": "Rocket Lab Corp",
-          "pct": 4.4285499999999995
+          "pct": 4.4278998
         },
         {
           "symbol": "GOOG",
           "name": "Alphabet Inc Class C",
-          "pct": 4.2027898
+          "pct": 4.20218
         },
         {
           "symbol": "AMZN",
           "name": "Amazon.com Inc",
-          "pct": 3.9210997999999995
+          "pct": 3.92053
         },
         {
           "symbol": "PLTR",
           "name": "Palantir Technologies Inc Ordinary Shares - Class A",
-          "pct": 3.7985798
+          "pct": 3.7980199999999997
         },
         {
           "symbol": "LHX",
           "name": "L3Harris Technologies Inc",
-          "pct": 3.5794
+          "pct": 3.5788800000000003
         },
         {
           "symbol": "TER",
           "name": "Teradyne Inc",
-          "pct": 3.4156899999999997
+          "pct": 3.4152
         }
       ],
-      "fetchedAt": "2026-12-12T16:16:50.881Z"
+      "fetchedAt": "2026-12-20T07:24:31.297Z"
     },
     "MU": {
       "type": "STOCK",
@@ -2443,5 +2443,5 @@
       "fetchedAt": "2026-12-17T18:39:50.692Z"
     }
   },
-  "lastRun": "2026-12-17T18:39:50.692Z"
+  "lastRun": "2026-12-20T07:24:32.106Z"
 }
