@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-22T08:14:49.358Z",
+  "lastRun": "2026-12-22T17:54:44.951Z",
   "lastError": null,
   "seen": [
     "2026-17183",
@@ -14,9 +14,25 @@
     "2026-13486",
     "2026-12286",
     "2026-22052",
-    "2026-23529"
+    "2026-23529",
+    "2026-26073"
   ],
   "candidates": [
+    {
+      "documentNumber": "2026-26073",
+      "title": "DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction",
+      "date": "2026-12-22",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26073/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and",
+      "type": "Rule",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "agencyCount": 2,
+      "matchedTerm": "\"critical minerals\" determination",
+      "mentionsTracked": [],
+      "isNew": true
+    },
     {
       "documentNumber": "2026-23529",
       "title": "Addressing Remote Access to Advanced Semiconductors",
