@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-12-22T17:54:44.951Z",
+  "lastRun": "2026-12-22T20:01:53.611Z",
   "lastError": null,
   "seen": [
     "2026-17183",
@@ -31,7 +31,7 @@
       "agencyCount": 2,
       "matchedTerm": "\"critical minerals\" determination",
       "mentionsTracked": [],
-      "isNew": true
+      "isNew": false
     },
     {
       "documentNumber": "2026-23529",
