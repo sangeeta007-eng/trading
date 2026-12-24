@@ -1245,73 +1245,73 @@
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Semiconductors",
-      "fetchedAt": "2026-12-17T18:39:49.123Z"
+      "fetchedAt": "2026-12-24T19:40:47.574Z"
     },
     "AVGO": {
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Semiconductors",
-      "fetchedAt": "2026-12-17T18:39:49.169Z"
+      "fetchedAt": "2026-12-24T19:40:47.626Z"
     },
     "TSLA": {
       "type": "STOCK",
       "sector": "Consumer Cyclical",
       "industry": "Auto Manufacturers",
-      "fetchedAt": "2026-12-17T18:39:49.217Z"
+      "fetchedAt": "2026-12-24T19:40:47.681Z"
     },
     "PLTR": {
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "fetchedAt": "2026-12-17T18:39:49.264Z"
+      "fetchedAt": "2026-12-24T19:40:47.733Z"
     },
     "COIN": {
       "type": "STOCK",
       "sector": "Financial Services",
       "industry": "Financial Data & Stock Exchanges",
-      "fetchedAt": "2026-12-17T18:39:49.320Z"
+      "fetchedAt": "2026-12-24T19:40:47.785Z"
     },
     "GOOGL": {
       "type": "STOCK",
       "sector": "Communication Services",
       "industry": "Internet Content & Information",
-      "fetchedAt": "2026-12-17T18:39:49.368Z"
+      "fetchedAt": "2026-12-24T19:40:47.835Z"
     },
     "META": {
       "type": "STOCK",
       "sector": "Communication Services",
       "industry": "Internet Content & Information",
-      "fetchedAt": "2026-12-17T18:39:49.415Z"
+      "fetchedAt": "2026-12-24T19:40:47.887Z"
     },
     "AMZN": {
       "type": "STOCK",
       "sector": "Consumer Cyclical",
       "industry": "Internet Retail",
-      "fetchedAt": "2026-12-17T18:39:49.462Z"
+      "fetchedAt": "2026-12-24T19:40:47.937Z"
     },
     "MSFT": {
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Software - Infrastructure",
-      "fetchedAt": "2026-12-17T18:39:49.511Z"
+      "fetchedAt": "2026-12-24T19:40:47.988Z"
     },
     "AAPL": {
       "type": "STOCK",
       "sector": "Technology",
       "industry": "Consumer Electronics",
-      "fetchedAt": "2026-12-17T18:39:49.605Z"
+      "fetchedAt": "2026-12-24T19:40:48.038Z"
     },
     "NFLX": {
       "type": "STOCK",
       "sector": "Communication Services",
       "industry": "Entertainment",
-      "fetchedAt": "2026-12-17T18:39:49.653Z"
+      "fetchedAt": "2026-12-24T19:40:48.090Z"
     },
     "XOM": {
       "type": "STOCK",
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
-      "fetchedAt": "2026-12-17T18:39:49.704Z"
+      "fetchedAt": "2026-12-24T19:40:48.137Z"
     },
     "SPY": {
       "type": "ETF",
@@ -1424,7 +1424,7 @@
           "pct": 1.7603400000000002
         }
       ],
-      "fetchedAt": "2026-12-17T18:39:49.763Z"
+      "fetchedAt": "2026-12-24T19:40:48.185Z"
     },
     "QQQ": {
       "type": "ETF",
@@ -1432,12 +1432,12 @@
         {
           "key": "technology",
           "name": "Technology",
-          "pct": 54.269999999999996
+          "pct": 54.26
         },
         {
           "key": "communication_services",
           "name": "Communications",
-          "pct": 12.34
+          "pct": 12.350000399999999
         },
         {
           "key": "consumer_cyclical",
@@ -1532,7 +1532,7 @@
           "pct": 2.95144
         }
       ],
-      "fetchedAt": "2026-12-17T18:39:49.810Z"
+      "fetchedAt": "2026-12-24T19:40:48.233Z"
     },
     "IWM": {
       "type": "ETF",
@@ -1645,7 +1645,7 @@
           "pct": 0.31988001
         }
       ],
-      "fetchedAt": "2026-12-17T18:39:49.858Z"
+      "fetchedAt": "2026-12-24T19:40:48.281Z"
     },
     "DIA": {
       "type": "ETF",
@@ -1748,7 +1748,7 @@
           "pct": 4.135399700000001
         }
       ],
-      "fetchedAt": "2026-12-17T18:39:49.906Z"
+      "fetchedAt": "2026-12-24T19:40:48.326Z"
     },
     "MDY": {
       "type": "ETF",
@@ -1861,7 +1861,7 @@
           "pct": 0.63521997
         }
       ],
-      "fetchedAt": "2026-12-17T18:39:49.958Z"
+      "fetchedAt": "2026-12-24T19:40:48.384Z"
     },
     "XLF": {
       "type": "ETF",
@@ -1934,7 +1934,7 @@
           "pct": 2.09238
         }
       ],
-      "fetchedAt": "2026-12-17T18:39:50.011Z"
+      "fetchedAt": "2026-12-24T19:40:48.430Z"
     },
     "XLE": {
       "type": "ETF",
@@ -1997,7 +1997,7 @@
           "pct": 3.3067501999999998
         }
       ],
-      "fetchedAt": "2026-12-17T18:39:50.060Z"
+      "fetchedAt": "2026-12-24T19:40:48.477Z"
     },
     "XLV": {
       "type": "ETF",
@@ -2060,7 +2060,7 @@
           "pct": 2.4494599999999997
         }
       ],
-      "fetchedAt": "2026-12-17T18:39:50.117Z"
+      "fetchedAt": "2026-12-24T19:40:48.525Z"
     },
     "XLI": {
       "type": "ETF",
@@ -2138,7 +2138,7 @@
           "pct": 2.36131
         }
       ],
-      "fetchedAt": "2026-12-17T18:39:50.212Z"
+      "fetchedAt": "2026-12-24T19:40:48.570Z"
     },
     "XLU": {
       "type": "ETF",
@@ -2201,7 +2201,7 @@
           "pct": 3.4746397
         }
       ],
-      "fetchedAt": "2026-12-17T18:39:50.264Z"
+      "fetchedAt": "2026-12-24T19:40:48.617Z"
     },
     "XLP": {
       "type": "ETF",
@@ -2274,7 +2274,7 @@
           "pct": 4.1843699999999995
         }
       ],
-      "fetchedAt": "2026-12-17T18:39:50.326Z"
+      "fetchedAt": "2026-12-24T19:40:48.664Z"
     },
     "XLY": {
       "type": "ETF",
@@ -2342,7 +2342,7 @@
           "pct": 2.09339
         }
       ],
-      "fetchedAt": "2026-12-17T18:39:50.375Z"
+      "fetchedAt": "2026-12-24T19:40:48.711Z"
     },
     "XLB": {
       "type": "ETF",
@@ -2410,38 +2410,38 @@
           "pct": 4.24138
         }
       ],
-      "fetchedAt": "2026-12-17T18:39:50.432Z"
+      "fetchedAt": "2026-12-24T19:40:48.756Z"
     },
     "GLD": {
       "type": "ETF",
       "sectors": [],
       "holdings": [],
-      "fetchedAt": "2026-12-17T18:39:50.479Z"
+      "fetchedAt": "2026-12-24T19:40:48.802Z"
     },
     "TLT": {
       "type": "ETF",
       "sectors": [],
       "holdings": [],
-      "fetchedAt": "2026-12-17T18:39:50.531Z"
+      "fetchedAt": "2026-12-24T19:40:48.855Z"
     },
     "SLV": {
       "type": "ETF",
       "sectors": [],
       "holdings": [],
-      "fetchedAt": "2026-12-17T18:39:50.594Z"
+      "fetchedAt": "2026-12-24T19:40:48.902Z"
     },
     "USO": {
       "type": "ETF",
       "sectors": [],
       "holdings": [],
-      "fetchedAt": "2026-12-17T18:39:50.645Z"
+      "fetchedAt": "2026-12-24T19:40:48.953Z"
     },
     "UNG": {
       "type": "ETF",
       "sectors": [],
       "holdings": [],
-      "fetchedAt": "2026-12-17T18:39:50.692Z"
+      "fetchedAt": "2026-12-24T19:40:48.998Z"
     }
   },
-  "lastRun": "2026-12-20T07:24:32.106Z"
+  "lastRun": "2026-12-24T19:40:48.998Z"
 }
